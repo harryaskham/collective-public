@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-11-29T02:02:40Z",
+ "generatedAt": "2026-11-29T06:57:14Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-86e15ae20c5ba19e.tar",
-  "sha256": "86e15ae20c5ba19ec6044a2cdab95ee703bcb42263290d44de224b14db95a078",
+  "asset": "shared-closure-ms-mac-840356cbb07be89e.tar",
+  "sha256": "840356cbb07be89e79fbaa302534be7b46444be2c883bc23bf3abce826bf7cfe",
   "bytes": 86958080
  },
  "tops": [
@@ -326,7 +326,6 @@
   "/nix/store/8c00bvhrdnfnwf1gla7kaxgwqdlc9a6x-zip-7.2.0.drv",
   "/nix/store/8diq1469zy52xprgnq3x6mg44p9wnxzm-cargo-package-fax-0.2.6.drv",
   "/nix/store/8fsjxvv10gyq349nds3n2pa4cxkyj7fx-cargo-package-icu_properties-2.2.0.drv",
-  "/nix/store/8ga4qljgi7l1n55iramw44nsdfgng7fb-agent-utils-durable-extensions.drv",
   "/nix/store/8gqqvx53rlng732mkffgg7cn2vfspd5d-cargo-package-serde_yaml-0.9.34+deprecated.drv",
   "/nix/store/8gvx60jkp9pzm434hglwzspqjwmnlsqv-error-code-3.3.2.drv",
   "/nix/store/8hfl1xd46z6gvf52hc6y47dbpbd6536d-suplex-ghostty-kit-2.2.2026111701.drv",
@@ -1168,6 +1167,7 @@
   "/nix/store/zkgycccxrfyrzmk6fk96pgph986ah4gz-codex-unwrapped.drv",
   "/nix/store/zkicbb6schkspvxg1185pdwaxrk6yrys-requests-2.32.5.drv",
   "/nix/store/zlgjva5sazfzglcqc2y5j0ldlqqwqlyj-cargo-package-predicates-core-1.0.10.drv",
+  "/nix/store/zmcqkhq4az9g8smcz49vmi0sp9541hyk-agent-utils-durable-extensions.drv",
   "/nix/store/znjsy23ldrmwlj1i52yq3dg21zpdj6y9-inheritCargoArtifactsHook.drv",
   "/nix/store/zprl5lra3fhm9nx9hfbhrcl77ff0fvrw-serialize-to-javascript-impl-0.1.2.drv",
   "/nix/store/zqkq5bam9sgcqnn62b06wnfxj817r627-cargo-package-ureq-2.12.1.drv",
