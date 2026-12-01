@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-11-29T06:57:14Z",
+ "generatedAt": "2026-12-01T03:09:33Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-840356cbb07be89e.tar",
-  "sha256": "840356cbb07be89e79fbaa302534be7b46444be2c883bc23bf3abce826bf7cfe",
+  "asset": "shared-closure-ms-mac-9b077964c84dd7cb.tar",
+  "sha256": "9b077964c84dd7cbb374e701623580d6d6757faebc1a86dcbad43889d4695131",
   "bytes": 86958080
  },
  "tops": [
@@ -38,7 +38,6 @@
   "/nix/store/0v599xd8p897cg6rbksfbqm41x1y4bf8-rust-docs-1.94.1-aarch64-apple-darwin.tar.xz.drv",
   "/nix/store/0vp80hs9n7kxzh49h6gx45bn36gsky6i-Cargo.toml.drv",
   "/nix/store/0vsab2050n6xvjb6dzfmlarzh2300m0q-rex.drv",
-  "/nix/store/0w0afi47q12xwhk9syx372hblwpl73lp-claude-tmux-warn.drv",
   "/nix/store/0wbyvg2ijfwygjsbv70wk0111x3qbq7m-claude-tmux.drv",
   "/nix/store/0wr5g4fa3js2rsvljfmwnb7aarhvb06w-futures-util-0.3.33.drv",
   "/nix/store/0wzxp3f65b0xb80vw194w1hna3nzbnbv-cltv-config-keyboard-unexpected.drv",
@@ -592,6 +591,7 @@
   "/nix/store/gwpl1kynyylc3zsdhf1s7dfp7yxnq323-cargo-package-idna-1.1.0.drv",
   "/nix/store/gxm5kw9n0i3hwhq1yyxpdv1hg6dj6qpz-cargo-package-nu-ansi-term-0.50.3.drv",
   "/nix/store/gy7d55c2z0l8fdyyyc9klhx4z2jk88i2-tauri-winres-0.3.6.drv",
+  "/nix/store/gza2l2kkndcl68i428wik0kajm45kw0w-claude-tmux-warn.drv",
   "/nix/store/h0j1lk3236k7yq5wk11bbkrhzi0c7w72-cargo-package-loop9-0.1.5.drv",
   "/nix/store/h13sqi5gmf8g1c20rky984lh6nvvjsjq-cargo-package-predicates-3.1.4.drv",
   "/nix/store/h2s4zl8igj8md61zn9ri95sg4pgclpvb-glib-macros-0.18.5.drv",
