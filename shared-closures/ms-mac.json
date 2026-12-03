@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-02T21:08:16Z",
+ "generatedAt": "2026-12-03T01:45:51Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-25a4b86f15316cf8.tar",
-  "sha256": "25a4b86f15316cf80f658f1aa08997bdcc1a5431cd43e35c1054480608ac7a85",
+  "asset": "shared-closure-ms-mac-a8c41d6666989fe9.tar",
+  "sha256": "a8c41d6666989fe9df9def2fd27abf0874e8ca5ac9b22a3d589ed0bb17afab6e",
   "bytes": 87050240
  },
  "tops": [
@@ -845,6 +845,7 @@
   "/nix/store/n865s1wrssscxkc3gib76k83cgk08rs9-cargo-package-futures-core-0.3.32.drv",
   "/nix/store/nacj0mncgmqq75jhpjbzcr3fx53pmgwl-cargo-package-syn-2.0.117.drv",
   "/nix/store/navvkvkivnqxpjwciw543iz0b9chy2aa-cargo-package-uds_windows-1.2.1.drv",
+  "/nix/store/nbqw90hafzrrvlwjn1jdyb58csy6k6kk-claude-tmux-warn.drv",
   "/nix/store/ncfdj093ydxykb9vbzpaci4bizzd5lli-gix-0.78.0.drv",
   "/nix/store/ncps7lxw71wkwbasxbdfhsfrfc3hc5nz-cargo-package-profiling-procmacros-1.0.17.drv",
   "/nix/store/ndbr6z939cdnmrzfaz1inp3a99pwaqia-gix-path-0.11.3.drv",
@@ -862,7 +863,6 @@
   "/nix/store/nnz07vbv6a8g2ld8bwla6vv0bhin1m3x-clap-4.6.5.drv",
   "/nix/store/npd5i8lzwk0x1kj95iav1dnrcg6lh7bg-chrome-socks.drv",
   "/nix/store/nph013k3byg4d59v11kwnmzavyx8gcjc-cargo-package-lazy_static-1.5.0.drv",
-  "/nix/store/npkdn12pxvzamiy2vfq2qaxdijmr8qqm-claude-tmux-warn.drv",
   "/nix/store/nq1530l1q6bny2vwc90qaaw6zri3midi-cargo-package-rustix-1.1.4.drv",
   "/nix/store/nrdavwgp0fc6rvvdbar06m8bm3053vk3-ash-0.38.0+1.3.281.drv",
   "/nix/store/nrwq3kcbx5mjgxxgh58dikj77r72gkpd-cargo-package-futures-sink-0.3.32.drv",
