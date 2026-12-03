@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-03T20:00:25Z",
+ "generatedAt": "2026-12-03T21:23:34Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-e4819fe03f363eaf.tar",
-  "sha256": "e4819fe03f363eaf639cf6194318ad6cfb6c3fa6b44d1b2bfd7c0443af2640c2",
-  "bytes": 87050240
+  "asset": "shared-closure-ms-mac-5f40f55117a38618.tar",
+  "sha256": "5f40f55117a38618879f837187cff2fce1834017b5ab77a46cdd8ba160280c0d",
+  "bytes": 87019520
  },
  "tops": [
   "/nix/store/02d4gp6v1r76gksr8kbv2g2cddc5vilb-web-sys-0.3.104.drv",
@@ -80,6 +80,7 @@
   "/nix/store/1wgp8i5328hpdgnfmxici3zib0y6j20n-cargo-package-winapi-0.3.9.drv",
   "/nix/store/1z29f6sx85b0kisirvpn7158mbd9xsdh-ahp-0.8.0.drv",
   "/nix/store/1zrij002m8lrkqkny0z69za2f5fxhzwd-cargo-package-rand_core-0.9.5.drv",
+  "/nix/store/1zsw0llw9wx8dgr134gnrrsqmw1sh63x-pi-coding-agent-1.8.0.tgz.drv",
   "/nix/store/201agf4y7198h2pmwm6ann8vbg735f6c-cargo-package-xattr-1.6.1.drv",
   "/nix/store/2029i6qdvfrlp4l3ir3fnccmfbs3gpw3-web_atoms-0.2.6.drv",
   "/nix/store/20xqxd0k47aa778z27l9sc1w3mwcyfad-cltv-kv-rm.drv",
@@ -568,7 +569,6 @@
   "/nix/store/gf8qzp1bak6n0fj3p5ipkvknkiw1smnm-cargo-package-serde_json-1.0.149.drv",
   "/nix/store/gfszj5f6zivbw8ra6s4d6gmsh06z1p4g-gix-ignore-0.19.1.drv",
   "/nix/store/ggkwkwv4y62dnq2m6d02zqrqkaadixs6-cargo-package-ordered-stream-0.2.0.drv",
-  "/nix/store/gh840841brl70nrik7w4wj4lb286rzzk-pi-src-with-lock.drv",
   "/nix/store/gih1bf0xfvx7616jrcq5xjq480kix6f0-data-url-0.3.2.drv",
   "/nix/store/gipkkks7px7kfzglhyc97fxcz18sd3kj-rustls-0.23.43.drv",
   "/nix/store/gj14hrwp3nj6b15zvrb5kiphb97ym5mb-string_cache_codegen-0.6.1.drv",
@@ -588,6 +588,7 @@
   "/nix/store/gva98qpwscisdf5xbpv3abwyv9as94rv-cargo-package-yoke-derive-0.8.2.drv",
   "/nix/store/gwf68g6bmlgb9i8ga4cdl89jkwgas0gk-tauri-utils-2.9.3.drv",
   "/nix/store/gwpl1kynyylc3zsdhf1s7dfp7yxnq323-cargo-package-idna-1.1.0.drv",
+  "/nix/store/gxlg0z8i92ac4hblsqrpsyr0pz2i8ki4-cargo-vendor-dir.drv",
   "/nix/store/gxm5kw9n0i3hwhq1yyxpdv1hg6dj6qpz-cargo-package-nu-ansi-term-0.50.3.drv",
   "/nix/store/gy7d55c2z0l8fdyyyc9klhx4z2jk88i2-tauri-winres-0.3.6.drv",
   "/nix/store/h0j1lk3236k7yq5wk11bbkrhzi0c7w72-cargo-package-loop9-0.1.5.drv",
@@ -689,6 +690,7 @@
   "/nix/store/jvm9zdfv2c1hf9dahcjfmlqhrr4ampby-tauri-codegen-2.6.3.drv",
   "/nix/store/jvsd5qm8nz9spzd4gjldnjzfi18iyg9a-cargo-package-schemars_derive-1.2.1.drv",
   "/nix/store/jvwi7s93174z06hiw5m5770v5pf1hqmy-cargo-package-difflib-0.4.0.drv",
+  "/nix/store/jx0ylmbbhzj3nfnnbkzcbkibivb6150h-claude-tmux-warn.drv",
   "/nix/store/jxw2apwyg0nxrjs5d1v08n1rvxbfwn9j-cargo-package-zerocopy-0.8.48.drv",
   "/nix/store/jywx5zj252ffkqg1146has1h8mglhsz9-urllib3-2.6.3.drv",
   "/nix/store/k04vads2syp9a19p0gyp4ii975x358pm-git-tmux.drv",
@@ -845,7 +847,6 @@
   "/nix/store/n865s1wrssscxkc3gib76k83cgk08rs9-cargo-package-futures-core-0.3.32.drv",
   "/nix/store/nacj0mncgmqq75jhpjbzcr3fx53pmgwl-cargo-package-syn-2.0.117.drv",
   "/nix/store/navvkvkivnqxpjwciw543iz0b9chy2aa-cargo-package-uds_windows-1.2.1.drv",
-  "/nix/store/nbqw90hafzrrvlwjn1jdyb58csy6k6kk-claude-tmux-warn.drv",
   "/nix/store/ncfdj093ydxykb9vbzpaci4bizzd5lli-gix-0.78.0.drv",
   "/nix/store/ncps7lxw71wkwbasxbdfhsfrfc3hc5nz-cargo-package-profiling-procmacros-1.0.17.drv",
   "/nix/store/ndbr6z939cdnmrzfaz1inp3a99pwaqia-gix-path-0.11.3.drv",
@@ -917,7 +918,6 @@
   "/nix/store/q66iah1ipg8px8r3l9zll0anx64k0r4v-wgpu-types-30.0.0.drv",
   "/nix/store/q6wq627k0j6r1h3vjx6xq61kqhqrr2ka-cargo-package-thread_local-1.1.9.drv",
   "/nix/store/q6wvdhc1yx8c012n5y02139zqn31w55v-cltv-file-help.drv",
-  "/nix/store/q8vz0brmk1abrf095zlpgx4670hnrg1m-cargo-vendor-dir.drv",
   "/nix/store/q93blyggqcl9x0ss74j0j3s45aj5zjsv-hm_.agdadefaults.drv",
   "/nix/store/q997w2xcwfv1smimf5bxc2gkwm10f8yz-cargo-package-hermit-abi-0.5.2.drv",
   "/nix/store/qa00fmf4138rnwbmrzs0jw6fyarmca7l-python3.14-fabric-3.2.3.drv",
@@ -2080,7 +2080,7 @@
   "pebble-client-0.1.0",
   "phf_codegen-0.13.1",
   "pi-checkout",
-  "pi-src-with-lock",
+  "pi-coding-agent-1.8.0.tgz",
   "pico-args-0.5.0",
   "pillow-12.1.1",
   "platform-tools_r37.0.1-darwin.zip",
@@ -2357,7 +2357,7 @@
  ],
  "counts": {
   "notOnPublicCache": 3173,
-  "publishable": 2408,
+  "publishable": 2407,
   "buildTops": 1180
  }
 }
