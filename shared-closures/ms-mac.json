@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-03T21:23:34Z",
+ "generatedAt": "2026-12-04T05:38:32Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-5f40f55117a38618.tar",
-  "sha256": "5f40f55117a38618879f837187cff2fce1834017b5ab77a46cdd8ba160280c0d",
-  "bytes": 87019520
+  "asset": "shared-closure-ms-mac-a684fd689e7d4e09.tar",
+  "sha256": "a684fd689e7d4e0908690cdfc7759ebea4913f1c62e0ffaca4a6c1320db2b037",
+  "bytes": 87050240
  },
  "tops": [
   "/nix/store/02d4gp6v1r76gksr8kbv2g2cddc5vilb-web-sys-0.3.104.drv",
@@ -80,7 +80,6 @@
   "/nix/store/1wgp8i5328hpdgnfmxici3zib0y6j20n-cargo-package-winapi-0.3.9.drv",
   "/nix/store/1z29f6sx85b0kisirvpn7158mbd9xsdh-ahp-0.8.0.drv",
   "/nix/store/1zrij002m8lrkqkny0z69za2f5fxhzwd-cargo-package-rand_core-0.9.5.drv",
-  "/nix/store/1zsw0llw9wx8dgr134gnrrsqmw1sh63x-pi-coding-agent-1.8.0.tgz.drv",
   "/nix/store/201agf4y7198h2pmwm6ann8vbg735f6c-cargo-package-xattr-1.6.1.drv",
   "/nix/store/2029i6qdvfrlp4l3ir3fnccmfbs3gpw3-web_atoms-0.2.6.drv",
   "/nix/store/20xqxd0k47aa778z27l9sc1w3mwcyfad-cltv-kv-rm.drv",
@@ -509,6 +508,7 @@
   "/nix/store/daprwbas18fhyx5yir109km123b3g4ry-pyproject-hook.drv",
   "/nix/store/db73acgal7dhqvh1xr31p1h4zsj37mhk-notify-debouncer-mini-0.5.0.drv",
   "/nix/store/dch71rqzmnq1b2rk1928378r6dbhg8ih-cargo-package-unarray-0.1.4.drv",
+  "/nix/store/dcwhmni612z4rgzsa8py80kdc4145vf2-pi-src-with-lock.drv",
   "/nix/store/dgvd9nl0f867g40n1xazllp3s1b7ckw3-gix-worktree-state-0.25.0.drv",
   "/nix/store/dgxh1byqsfid8zyvf3awznvml8mwjmi5-cargo-package-typenum-1.19.0.drv",
   "/nix/store/dhpxgn9dvw8a6sb4yfd2l1nsn1vb3l54-hm_kittykitty.conf.drv",
@@ -2080,7 +2080,7 @@
   "pebble-client-0.1.0",
   "phf_codegen-0.13.1",
   "pi-checkout",
-  "pi-coding-agent-1.8.0.tgz",
+  "pi-src-with-lock",
   "pico-args-0.5.0",
   "pillow-12.1.1",
   "platform-tools_r37.0.1-darwin.zip",
@@ -2357,7 +2357,7 @@
  ],
  "counts": {
   "notOnPublicCache": 3173,
-  "publishable": 2407,
+  "publishable": 2408,
   "buildTops": 1180
  }
 }
