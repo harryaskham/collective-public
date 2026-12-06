@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-06T13:17:12Z",
+ "generatedAt": "2026-12-06T15:50:49Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-fbed419a3dc482fc.tar",
-  "sha256": "fbed419a3dc482fc5c1c21b57a2ae5f59e56097e77ad6a645b34856e85280e5a",
+  "asset": "shared-closure-ms-mac-d3aeab91ad6b7a81.tar",
+  "sha256": "d3aeab91ad6b7a8161174acbb5a04a6ef58e9cea620b87c2111f4373151ca9c5",
   "bytes": 95549440
  },
  "tops": [
@@ -544,6 +544,7 @@
   "/nix/store/949xyka3phwhqjpi9c9rz0g2r33qklsc-cargo-package-phf_codegen-0.11.3.drv",
   "/nix/store/962myd10p8zzgm95710s6bs8bwjp3xz5-cargo-package-gix-discover-0.46.0.drv",
   "/nix/store/965idb8z3g3p4g8pzdf0f9lh6h2ys461-cargo-package-fontdb-0.23.0.drv",
+  "/nix/store/96gb341ycz969ch82n6nqwgiy7cmgfyh-shared-closure-refresh.drv",
   "/nix/store/98cv5hw7jj8g3q4yy8fids7ngs83kyv4-hhear.drv",
   "/nix/store/98gk5z14ypfsvzhq5pajnnk8yqrla894-cargo-package-xcursor-0.3.11.drv",
   "/nix/store/98lbiqswvdwv8nn60ca3vnmmg1bram30-pebble-client-0.1.0.drv",
@@ -911,7 +912,6 @@
   "/nix/store/gjz6262i5rhxr63kyfkc9l3d30k650nm-cargo-package-tokio-rustls-0.26.4.drv",
   "/nix/store/gk16aaikij8j6r7sj55xpj0xansyny66-cargo-package-aligned-vec-0.6.4.drv",
   "/nix/store/gkll4rv67khwdi1xqv6xbwdqqa9wapkn-cargo-package-wezterm-blob-leases-0.1.1.drv",
-  "/nix/store/gl464cmj03icjiz4gyybh4xa08wfm7pi-shared-closure-refresh.drv",
   "/nix/store/gl6vj0zrssl21lvb3i33iknlsdrpmldm-cargo-package-gix-credentials-0.35.0.drv",
   "/nix/store/glh25g843sgmf43wnnl59cyjk15i1dc7-cargo-package-bytes-1.11.1.drv",
   "/nix/store/glhma4zli7bm0hrrl0lzmy711r4cviqx-cargo-package-gdk-sys-0.18.2.drv",
