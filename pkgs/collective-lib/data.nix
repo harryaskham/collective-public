@@ -31,6 +31,8 @@ in rec {
     NixOS = "nixos";
     NixOnDroid = "nix-on-droid";
     NixDarwin = "nix-darwin";
+    # Wear NOD's proot on a Wear OS watch (android-utils' wear-on-droid).
+    WearOnDroid = "wear-on-droid";
   };
 
   System = {
@@ -49,6 +51,10 @@ in rec {
     NixDarwin = {
       architecture = Architecture.Darwin;
       systemType = SystemType.NixDarwin;
+    };
+    WearOnDroid = {
+      architecture = Architecture.Aarch64;
+      systemType = SystemType.WearOnDroid;
     };
   };
 
