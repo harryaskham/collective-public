@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-05T21:00:17Z",
+ "generatedAt": "2026-12-06T02:16:28Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-efcb7b9dc1ea803b.tar",
-  "sha256": "efcb7b9dc1ea803ba657aa18e2df6586b10d56a8943ab60daa6b0563976ddcca",
-  "bytes": 93921280
+  "asset": "shared-closure-ms-mac-3cb547da6e9ed633.tar",
+  "sha256": "3cb547da6e9ed633a5a049bd21e8a4ccdf3fef9c1bc419d2d676fe102e49e29f",
+  "bytes": 93962240
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -123,7 +123,6 @@
   "/nix/store/1zdwmj05iqpy0wac1hf772dcpija02a4-cargo-package-rcgen-0.13.2.drv",
   "/nix/store/1zf27n5qzh88kl5i6778j1zr5dzmsi87-cargo-package-inotify-sys-0.1.8.drv",
   "/nix/store/1zrij002m8lrkqkny0z69za2f5fxhzwd-cargo-package-rand_core-0.9.5.drv",
-  "/nix/store/1zsw0llw9wx8dgr134gnrrsqmw1sh63x-pi-coding-agent-1.8.0.tgz.drv",
   "/nix/store/201agf4y7198h2pmwm6ann8vbg735f6c-cargo-package-xattr-1.6.1.drv",
   "/nix/store/20xqxd0k47aa778z27l9sc1w3mwcyfad-cltv-kv-rm.drv",
   "/nix/store/2122mbfxl9fgysjh2sx9xh5giqw6j0nw-cargo-package-miniz_oxide-0.8.9.drv",
@@ -150,6 +149,7 @@
   "/nix/store/2dg9rxx6jx01nmsvrl974fpxivz48gwx-cargo-package-strum-0.28.0.drv",
   "/nix/store/2fq61fdmk1pgli8vk1dnibl7xhcv0b5f-cargo-package-zerovec-derive-0.11.6.drv",
   "/nix/store/2g471w8saiy83237h5q5dj3y66r4263s-cargo-package-bstr-1.12.1.drv",
+  "/nix/store/2gilln7vjhdx86qi1gxvrcn0zpx68cks-home-manager-agent-domains.drv",
   "/nix/store/2gz1yg4g1rzi7k6338kqqbzy4jggs7qm-greenlet-3.3.1.drv",
   "/nix/store/2h2z3cy4vggs3cm71mzr0b2j78d7i87f-cargo-package-ratatui-crossterm-0.1.2.drv",
   "/nix/store/2h4h1isjn0a9xqw5bjc4kqwcsbi90djp-cargo-package-muda-0.19.3.drv",
@@ -801,6 +801,7 @@
   "/nix/store/daprwbas18fhyx5yir109km123b3g4ry-pyproject-hook.drv",
   "/nix/store/daqmjf1i8mrd6hpn5bni73dj1jyprd61-cargo-package-objc2-0.6.4.drv",
   "/nix/store/dch71rqzmnq1b2rk1928378r6dbhg8ih-cargo-package-unarray-0.1.4.drv",
+  "/nix/store/dcwhmni612z4rgzsa8py80kdc4145vf2-pi-src-with-lock.drv",
   "/nix/store/ddvvm95h8895gbaygrs80a0lyir7jgjs-cargo-package-memchr-2.8.3.drv",
   "/nix/store/dg51ij2sfs6gkdcfl0cphglv8f3zsxhk-typing-inspection-0.4.2.drv",
   "/nix/store/dgflsqw82csda70hp90bhpg06ffazq6d-cargo-package-tinystr-0.8.4.drv",
@@ -1311,7 +1312,6 @@
   "/nix/store/mg24283cdpds9az9rfriiymkvrknz2fn-cltv-nix-cache.drv",
   "/nix/store/mgv083hqalgpw2qnrky45a9hj88p0jm7-cargo-package-embed_plist-1.2.2.drv",
   "/nix/store/mhf3dk669lxrlcp1jixvc0cjindbrz53-cltv-template.drv",
-  "/nix/store/mhw0g6jaqjsvs1qz9arxxq8jwxk59cyp-home-manager-agent-domains.drv",
   "/nix/store/mj409rd7d35373kwg6ibkyvnyvyij7mc-cargo-package-crossbeam-channel-0.5.16.drv",
   "/nix/store/mjjfx43vbjkfw4ri4n4ixf27p19h2lhy-cargo-package-wit-parser-0.244.0.drv",
   "/nix/store/ml32zsamzfrnhjmhp85wy09rgqyb7mgi-cargo-package-zbus_names-3.0.0.drv",
@@ -3591,7 +3591,7 @@
   "pdf-extract-0.12.0",
   "pebble-client-0.1.0",
   "pi-checkout",
-  "pi-coding-agent-1.8.0.tgz",
+  "pi-src-with-lock",
   "pico-args-0.5.0",
   "pillow-12.1.1",
   "platform-tools_r37.0.1-darwin.zip",
@@ -3808,8 +3808,8 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4476,
-  "publishable": 3583,
+  "notOnPublicCache": 4479,
+  "publishable": 3585,
   "buildTops": 1908
  }
 }
