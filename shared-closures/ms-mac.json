@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-06T02:16:28Z",
+ "generatedAt": "2026-12-06T02:35:17Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-3cb547da6e9ed633.tar",
-  "sha256": "3cb547da6e9ed633a5a049bd21e8a4ccdf3fef9c1bc419d2d676fe102e49e29f",
-  "bytes": 93962240
+  "asset": "shared-closure-ms-mac-5ef0d8e463fbcd40.tar",
+  "sha256": "5ef0d8e463fbcd40ebf7a0edb7e2b75608e20c9e6f31cb9320c23416aeeb424c",
+  "bytes": 93921280
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -37,7 +37,6 @@
   "/nix/store/0hb32xyn7idgij861r9djddzfl7s74vf-cargo-package-core-graphics-types-0.2.0.drv",
   "/nix/store/0ilgyrggvy72pp3wbjk7bsf4flq95g91-cargo-package-derive_more-2.1.1.drv",
   "/nix/store/0irapmj5qz0m0f80p1kdpzdcnhgi8pz1-cargo-package-proc-macro-error-1.0.4.drv",
-  "/nix/store/0jfsyni3a42w63zmg2nhhzh65ii978lv-cargo-vendor-dir.drv",
   "/nix/store/0jjsh9fbbh4aqqqaaa14p6i2k1jq98c6-cargo-package-simd-adler32-0.3.9.drv",
   "/nix/store/0jm87v3hrz9b3lrlmin51mla0ipxbb7n-cargo-package-windows-sys-0.60.2.drv",
   "/nix/store/0km3zm5lxamf3f2yfxfp9smqwix19xqp-cargo-package-quinn-proto-0.11.17.drv",
@@ -123,6 +122,7 @@
   "/nix/store/1zdwmj05iqpy0wac1hf772dcpija02a4-cargo-package-rcgen-0.13.2.drv",
   "/nix/store/1zf27n5qzh88kl5i6778j1zr5dzmsi87-cargo-package-inotify-sys-0.1.8.drv",
   "/nix/store/1zrij002m8lrkqkny0z69za2f5fxhzwd-cargo-package-rand_core-0.9.5.drv",
+  "/nix/store/1zsw0llw9wx8dgr134gnrrsqmw1sh63x-pi-coding-agent-1.8.0.tgz.drv",
   "/nix/store/201agf4y7198h2pmwm6ann8vbg735f6c-cargo-package-xattr-1.6.1.drv",
   "/nix/store/20xqxd0k47aa778z27l9sc1w3mwcyfad-cltv-kv-rm.drv",
   "/nix/store/2122mbfxl9fgysjh2sx9xh5giqw6j0nw-cargo-package-miniz_oxide-0.8.9.drv",
@@ -572,6 +572,7 @@
   "/nix/store/9fd4hag3ql7dwrb37qgkrz0cp8vh8fnf-cargo-package-serial-unix-0.4.0.drv",
   "/nix/store/9gbv7zd17l2gwzr7qrsc97cjvy6rgihd-cargo-package-async-task-4.7.1.drv",
   "/nix/store/9gn85k7i1gibxd656zrwff42j029d5f6-cargo-package-crc32fast-1.5.0.drv",
+  "/nix/store/9gx360fxmdzq8zk2rk6grh86xm3qw5mk-cltv-nix-gc.drv",
   "/nix/store/9hmj6yawzh28dgd4ia77arxr887k909w-cargo-package-askama_parser-0.16.0.drv",
   "/nix/store/9i1nqkbxzqsmsllpgb6kyhaz4crr6q0r-cargo-package-bitflags-2.13.1.drv",
   "/nix/store/9i3kj20z9w7vkh0j2szbcd2hvab50md0-cargo-package-lru-0.18.4.drv",
@@ -640,7 +641,6 @@
   "/nix/store/al83jvl01ph2f7nai84asnqfn8jz5grz-cargo-package-windows_x86_64_gnullvm-0.52.6.drv",
   "/nix/store/al96nnz18s75fysanfjxqf8pmkvf5vgh-js-sys-0.3.97.drv",
   "/nix/store/al99k41wnb731g8r671nliy5v1dzfyf3-cltv-nix-eval-home.drv",
-  "/nix/store/alavh2sxcn2njwbhpyyg71hiinibkgw5-cltv-nix-gc.drv",
   "/nix/store/alcpyxcs7n8mm68flc27lx45b58ywynd-cargo-package-tinyvec-1.12.0.drv",
   "/nix/store/alfcaw8dx7wzvmhxcbyv3bqman3s3rff-cargo-package-zerovec-0.11.6.drv",
   "/nix/store/amcnhh14nqj87pyjxsxgi92kzl58c0iy-cargo-package-enumflags2-0.7.12.drv",
@@ -801,7 +801,6 @@
   "/nix/store/daprwbas18fhyx5yir109km123b3g4ry-pyproject-hook.drv",
   "/nix/store/daqmjf1i8mrd6hpn5bni73dj1jyprd61-cargo-package-objc2-0.6.4.drv",
   "/nix/store/dch71rqzmnq1b2rk1928378r6dbhg8ih-cargo-package-unarray-0.1.4.drv",
-  "/nix/store/dcwhmni612z4rgzsa8py80kdc4145vf2-pi-src-with-lock.drv",
   "/nix/store/ddvvm95h8895gbaygrs80a0lyir7jgjs-cargo-package-memchr-2.8.3.drv",
   "/nix/store/dg51ij2sfs6gkdcfl0cphglv8f3zsxhk-typing-inspection-0.4.2.drv",
   "/nix/store/dgflsqw82csda70hp90bhpg06ffazq6d-cargo-package-tinystr-0.8.4.drv",
@@ -1054,6 +1053,7 @@
   "/nix/store/iacc2n0a1j1prsdngqdwj26zi9p8akc2-cargo-package-termios-0.2.2.drv",
   "/nix/store/iaxx01xgqpvm1spw36801ak92697x70f-cargo-package-tinyvec-1.11.0.drv",
   "/nix/store/ibk4sxk5q5yrq08nw18k3wlz6fcrkfpd-Cargo.toml.drv",
+  "/nix/store/if0gyybhg9l2n14ryjgpsgqh43ddgqkx-cargo-vendor-dir.drv",
   "/nix/store/ifdm4znwcfszq14knjkbmsx7y80xmxk6-cargo-package-windows-targets-0.53.5.drv",
   "/nix/store/ig0xwgh4xw8nxvv738w6flbayh9mb6k0-cargo-package-security-framework-3.7.0.drv",
   "/nix/store/igfgljl3f3s63irplhlwf5n959cyj88f-cargo-package-windows-link-0.2.1.drv",
@@ -3591,7 +3591,7 @@
   "pdf-extract-0.12.0",
   "pebble-client-0.1.0",
   "pi-checkout",
-  "pi-src-with-lock",
+  "pi-coding-agent-1.8.0.tgz",
   "pico-args-0.5.0",
   "pillow-12.1.1",
   "platform-tools_r37.0.1-darwin.zip",
@@ -3809,7 +3809,7 @@
  ],
  "counts": {
   "notOnPublicCache": 4479,
-  "publishable": 3585,
+  "publishable": 3584,
   "buildTops": 1908
  }
 }
