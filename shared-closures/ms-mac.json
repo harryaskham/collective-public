@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-06T10:50:45Z",
+ "generatedAt": "2026-12-06T13:17:12Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-8362592baa573a18.tar",
-  "sha256": "8362592baa573a1851d0a85e3bd2e67002c83d397b2a4ff39b10951d10260d79",
+  "asset": "shared-closure-ms-mac-fbed419a3dc482fc.tar",
+  "sha256": "fbed419a3dc482fc5c1c21b57a2ae5f59e56097e77ad6a645b34856e85280e5a",
   "bytes": 95549440
  },
  "tops": [
@@ -104,6 +104,7 @@
   "/nix/store/1qxl59wxljmkkrv0z2n8rhpaxizjdrqr-cargo-package-rustls-0.23.43.drv",
   "/nix/store/1qz9r1b3ywg89shn38dan4zgrlpbmxrj-cargo-package-zune-inflate-0.2.54.drv",
   "/nix/store/1r3zm32zfdfpzh41d6aqifhpc6yfd9xa-cargo-package-libredox-0.1.20.drv",
+  "/nix/store/1rsvz9gwbca6lbyihvhb0y4fy39cchrw-cltv-nix-gc.drv",
   "/nix/store/1s8cd525g29bds3715zlpkfp7y7rfl4y-cargo-package-syn-3.0.4.drv",
   "/nix/store/1sggvshk3ya1dd6sd54583cznlqrfr33-cargo-package-gdk-0.18.2.drv",
   "/nix/store/1sq7bqayxnrmfc8z9l03a22bjd8w9xzm-objc2-core-bluetooth-0.2.2.drv",
@@ -557,7 +558,6 @@
   "/nix/store/9fd4hag3ql7dwrb37qgkrz0cp8vh8fnf-cargo-package-serial-unix-0.4.0.drv",
   "/nix/store/9gbv7zd17l2gwzr7qrsc97cjvy6rgihd-cargo-package-async-task-4.7.1.drv",
   "/nix/store/9gn85k7i1gibxd656zrwff42j029d5f6-cargo-package-crc32fast-1.5.0.drv",
-  "/nix/store/9gx360fxmdzq8zk2rk6grh86xm3qw5mk-cltv-nix-gc.drv",
   "/nix/store/9hmj6yawzh28dgd4ia77arxr887k909w-cargo-package-askama_parser-0.16.0.drv",
   "/nix/store/9i1nqkbxzqsmsllpgb6kyhaz4crr6q0r-cargo-package-bitflags-2.13.1.drv",
   "/nix/store/9i3kj20z9w7vkh0j2szbcd2hvab50md0-cargo-package-lru-0.18.4.drv",
@@ -3703,7 +3703,7 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4479,
+  "notOnPublicCache": 4481,
   "publishable": 3595,
   "buildTops": 1853
  }
