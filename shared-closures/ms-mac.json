@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-08T19:37:59Z",
+ "generatedAt": "2026-12-08T20:44:23Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-1327dbbc2bf1d3c2.tar",
-  "sha256": "1327dbbc2bf1d3c277d78a672f8dd620c5ee933dd39feef6d9ebeafc5b157757",
-  "bytes": 95559680
+  "asset": "shared-closure-ms-mac-50cd7cb36fa2d5ec.tar",
+  "sha256": "50cd7cb36fa2d5ec5191f511f7437236e61bb06abda80f913e75b696735d83fe",
+  "bytes": 95569920
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -145,7 +145,6 @@
   "/nix/store/2dg9rxx6jx01nmsvrl974fpxivz48gwx-cargo-package-strum-0.28.0.drv",
   "/nix/store/2fq61fdmk1pgli8vk1dnibl7xhcv0b5f-cargo-package-zerovec-derive-0.11.6.drv",
   "/nix/store/2g471w8saiy83237h5q5dj3y66r4263s-cargo-package-bstr-1.12.1.drv",
-  "/nix/store/2gilln7vjhdx86qi1gxvrcn0zpx68cks-home-manager-agent-domains.drv",
   "/nix/store/2gz1yg4g1rzi7k6338kqqbzy4jggs7qm-greenlet-3.3.1.drv",
   "/nix/store/2h2z3cy4vggs3cm71mzr0b2j78d7i87f-cargo-package-ratatui-crossterm-0.1.2.drv",
   "/nix/store/2h4h1isjn0a9xqw5bjc4kqwcsbi90djp-cargo-package-muda-0.19.3.drv",
@@ -580,6 +579,7 @@
   "/nix/store/9n72dixqx9rzy958mwplv2rprm59g8v8-cltv-system-help.drv",
   "/nix/store/9q2mgbqiqz4dmp2872lll4z5zimhg2k9-torch-test.drv",
   "/nix/store/9qfn89vygk7c1j0ksd1f60q27a6i6i62-cargo-package-gix-attributes-0.30.1.drv",
+  "/nix/store/9sb2a3zcnjfq3hbil76ny1cxw8vd4k2l-home-manager-agent-domains.drv",
   "/nix/store/9sdmlfil1nak99x7cgqdjg97psdyka3j-cargo-package-wgpu-naga-bridge-30.0.2.drv",
   "/nix/store/9v1cyrxvhbd7w1nwxlwvyyryvnf1yxqc-cargo-package-gix-hashtable-0.12.0.drv",
   "/nix/store/9vv66538x2gvbk52bakn6bmb280llqdc-cargo-package-event-listener-5.4.2.drv",
@@ -3703,8 +3703,8 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4486,
-  "publishable": 3597,
+  "notOnPublicCache": 4489,
+  "publishable": 3598,
   "buildTops": 1853
  }
 }
