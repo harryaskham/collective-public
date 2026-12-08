@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-08T16:09:58Z",
+ "generatedAt": "2026-12-08T19:37:59Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-4cfe8949cd91b699.tar",
-  "sha256": "4cfe8949cd91b69932f5641960fd9fb772504b3fc726f3bc78bacbd734a6a205",
-  "bytes": 95528960
+  "asset": "shared-closure-ms-mac-1327dbbc2bf1d3c2.tar",
+  "sha256": "1327dbbc2bf1d3c277d78a672f8dd620c5ee933dd39feef6d9ebeafc5b157757",
+  "bytes": 95559680
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -119,7 +119,6 @@
   "/nix/store/1zdwmj05iqpy0wac1hf772dcpija02a4-cargo-package-rcgen-0.13.2.drv",
   "/nix/store/1zf27n5qzh88kl5i6778j1zr5dzmsi87-cargo-package-inotify-sys-0.1.8.drv",
   "/nix/store/1zrij002m8lrkqkny0z69za2f5fxhzwd-cargo-package-rand_core-0.9.5.drv",
-  "/nix/store/1zsw0llw9wx8dgr134gnrrsqmw1sh63x-pi-coding-agent-1.8.0.tgz.drv",
   "/nix/store/201agf4y7198h2pmwm6ann8vbg735f6c-cargo-package-xattr-1.6.1.drv",
   "/nix/store/20xqxd0k47aa778z27l9sc1w3mwcyfad-cltv-kv-rm.drv",
   "/nix/store/2122mbfxl9fgysjh2sx9xh5giqw6j0nw-cargo-package-miniz_oxide-0.8.9.drv",
@@ -786,6 +785,7 @@
   "/nix/store/daprwbas18fhyx5yir109km123b3g4ry-pyproject-hook.drv",
   "/nix/store/daqmjf1i8mrd6hpn5bni73dj1jyprd61-cargo-package-objc2-0.6.4.drv",
   "/nix/store/dch71rqzmnq1b2rk1928378r6dbhg8ih-cargo-package-unarray-0.1.4.drv",
+  "/nix/store/dcwhmni612z4rgzsa8py80kdc4145vf2-pi-src-with-lock.drv",
   "/nix/store/ddvvm95h8895gbaygrs80a0lyir7jgjs-cargo-package-memchr-2.8.3.drv",
   "/nix/store/dgflsqw82csda70hp90bhpg06ffazq6d-cargo-package-tinystr-0.8.4.drv",
   "/nix/store/dgxh1byqsfid8zyvf3awznvml8mwjmi5-cargo-package-typenum-1.19.0.drv",
@@ -3514,7 +3514,7 @@
   "pdf-extract-0.12.0",
   "pebble-client-0.1.0",
   "pi-checkout",
-  "pi-coding-agent-1.8.0.tgz",
+  "pi-src-with-lock",
   "pico-args-0.5.0",
   "pillow-12.1.1",
   "platform-tools_r37.0.1-darwin.zip",
@@ -3704,7 +3704,7 @@
  ],
  "counts": {
   "notOnPublicCache": 4486,
-  "publishable": 3596,
+  "publishable": 3597,
   "buildTops": 1853
  }
 }
