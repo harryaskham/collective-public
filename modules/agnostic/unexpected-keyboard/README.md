@@ -22,6 +22,10 @@
   what Lifetail hears is typed into the field as it is heard, and corrected when each utterance's final
   text lands; the glyph is lit. Set the daemon in Omni → Settings → Lifetail (a
   `lifetail://pair?server=…&token=…` link, or the server and token). An older Omni has no such key.
+- **L ↘ → ** turns Omni's send mode on and off (`omni_send_toggle`, Omni 1.33.51+). While it is on, what is
+  typed goes to an Omni relay (`omni serve`) for the device set in Omni → Settings → Relay, and nothing is typed
+  into the phone; the glyph is lit. An older Omni has no such key and types the key's name instead. In the
+  29-key layouts, where L's lower corners are **:** and **;**, the toggle is **L ↓** (south, between them).
 - **C ↑ → **, **V ↑ → 󰞒**, **N ↑ → ** hide, minimize, and restore windows.
   Minimize uses Nerd Font `md-arrow_collapse_down` (U+F0792), not an underline.
 

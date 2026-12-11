@@ -92,6 +92,8 @@ in {
       movePunctuationToL = updateKey 1 8 (precompose [
         (setCardinal.se (kv.k _.";"))
         (setCardinal.sw (kv.k _.":"))
+        # Omni's send mode toggle gives its south-east corner to ";" here and sits south, between the two.
+        (setCardinal.s ((kv.k _.omni_send_toggle) // {legend = "";}))
       ]);
 
       movePunctuationToM = updateKey 2 6 (precompose [
@@ -350,7 +352,7 @@ in {
       _
         "" nw.lifetail_toggle  ne."\""  # nf-fa-microphone (U+F130): Lifetail input on/off.
                 c.l
-        "⌥" sw.alt
+        "⌥" sw.alt   "" se.omni_send_toggle  # nf-fa-paper_plane (U+F1D8): Omni send mode on/off.
       _
         nw.shift     ne.del
                 c.bsp

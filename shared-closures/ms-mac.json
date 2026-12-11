@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-11T10:22:03Z",
+ "generatedAt": "2026-12-11T18:10:46Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-cd653ca1fe583a92.tar",
-  "sha256": "cd653ca1fe583a929e46fe0705aafd29e01fcc68cf858ff116dcc4a5aba9df98",
-  "bytes": 95539200
+  "asset": "shared-closure-ms-mac-c39b02063009453f.tar",
+  "sha256": "c39b02063009453f6f564c3ae159361b58c42daaa70d0de7beadf4efef45fe9c",
+  "bytes": 95569920
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -190,7 +190,6 @@
   "/nix/store/34ajmk30ncykwnrbshbh4hrqkvdsikdp-cltv-desktop-server.drv",
   "/nix/store/34fka5h2h8a58ywh3idmwsqzwdfvismn-cargo-package-core-foundation-sys-0.8.7.drv",
   "/nix/store/34fy0ajgx0vf337b3n5prhs7377z0dlh-cargo-package-async-lock-3.5.0.drv",
-  "/nix/store/3580vpz1130qlrg82nwirfll0l5h28xz-pi-coding-agent-1.9.1.tgz.drv",
   "/nix/store/36131ycgy760ia5l06a45pxyk61vvl9y-cargo-package-reqwest-0.12.28.drv",
   "/nix/store/361vwbifsib0g8glm7whnrjscwq25mc1-waypipe-darwin-0.11.2-darwin.1.drv",
   "/nix/store/362lllsx6qdfj7qhjr84mjngqzn69bly-cargo-package-wayland-protocols-wlr-0.3.12.drv",
@@ -1400,6 +1399,7 @@
   "/nix/store/p8l4nrmcqz33ra7yijqs16k24bwkkk63-hotspot-ip.drv",
   "/nix/store/p9m5f9m2syhmqm4z3x1mba8gdqvw4922-rustls-pki-types-1.14.1.drv",
   "/nix/store/p9p2m181wa7dq04bsbgmag585wl4ax4z-cargo-package-precomputed-hash-0.1.1.drv",
+  "/nix/store/pa241xznv9naphdw2wclbl0qr8pyvh3b-pi-src-with-lock.drv",
   "/nix/store/pab92bigv0c0qd7hrphdarhpwqagrkff-cargo-package-objc2-foundation-0.3.2.drv",
   "/nix/store/pb1m8yrakixa1lm12jajjhl7nfry36rm-cargo-package-tokio-1.53.1.drv",
   "/nix/store/pb92pyvnszpccx05bwlr8wgi0siqahsr-cargo-package-gix-commitgraph-0.32.0.drv",
@@ -3514,7 +3514,7 @@
   "pdf-extract-0.12.0",
   "pebble-client-0.1.0",
   "pi-checkout",
-  "pi-coding-agent-1.9.1.tgz",
+  "pi-src-with-lock",
   "pico-args-0.5.0",
   "pillow-12.1.1",
   "platform-tools_r37.0.1-darwin.zip",
@@ -3704,7 +3704,7 @@
  ],
  "counts": {
   "notOnPublicCache": 4497,
-  "publishable": 3597,
+  "publishable": 3598,
   "buildTops": 1853
  }
 }

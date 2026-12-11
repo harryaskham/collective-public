@@ -301,6 +301,8 @@ let
               "flotilla_shortcuts"
               # Lifetail input on/off (Omni 1.33.43+): what Lifetail hears is typed into the field.
               "lifetail_toggle"
+              # Send mode on/off (Omni 1.33.51+): what is typed goes to an Omni relay's device, not into the phone.
+              "omni_send_toggle"
             ] // selfAttrs (genList (i: "flotilla_${toString (i + 1)}") 12);
             in if cfg.enableFork then xs else mapAttrs (_: _: "removed") xs;
         };
@@ -1425,6 +1427,15 @@ rec {
           in expect.eq [l.nw.k l.nw.legend l.ne.k] ["lifetail_toggle" "" "\""]
         ) compact;
         upstreamLifetail = expect.eq upstream.lib.codes._.lifetail_toggle "removed";
+        # Omni's send mode toggle is south-east on L, which keeps Alt south-west. In the 29-key layouts L's two
+        # lower corners are ":" and ";", and the toggle sits south between them.
+        sendToggle = mapAttrs (name: layout:
+          let l = head (filter (k: k.c != null && k.c.k == "l") (concatMap (row: row.keys) layout.keyboard.rows));
+          in if hasInfix "keys29" name
+            then expect.eq [l.s.k l.s.legend l.sw.k l.se.k] ["omni_send_toggle" "" ":" ";"]
+            else expect.eq [l.se.k l.se.legend l.sw.k] ["omni_send_toggle" "" "alt"]
+        ) compact;
+        upstreamSend = expect.eq upstream.lib.codes._.omni_send_toggle "removed";
         # Flotilla's grid of spaces (one per Harbour page): S keeps W/E for previous/next and gains north/south.
         spaceGrid = mapAttrs (_: layout:
           let s = head (filter (k: k.c != null && k.c.k == "s") (concatMap (row: row.keys) layout.keyboard.rows));
