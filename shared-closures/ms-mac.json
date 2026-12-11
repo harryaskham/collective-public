@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-10T14:03:54Z",
+ "generatedAt": "2026-12-11T00:22:56Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-a0911c2cd1741756.tar",
-  "sha256": "a0911c2cd174175620fb534016359ea838cfc72b422c609e1a46c6f51bc71b04",
-  "bytes": 95539200
+  "asset": "shared-closure-ms-mac-af90b0c03814723e.tar",
+  "sha256": "af90b0c03814723e452e2f339abf25932a1727c00e95bf8d6ff0fa97f72f092b",
+  "bytes": 95569920
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -170,7 +170,6 @@
   "/nix/store/2s06ypqlj405y92azfrg1b3zg0hysdq3-cargo-package-skrifa-0.40.0.drv",
   "/nix/store/2skw4dq0cxppfx017cwwkf9vqb9djanx-vimplugin-vim-sensible-2.0-unstable-2024-06-08.drv",
   "/nix/store/2v06rw25rafva72f6585sl4y8pafxk4q-cargo-package-notify-rust-4.18.2.drv",
-  "/nix/store/2v215121vm0w5r3ww8j6xkb3zfq36wvk-pi-coding-agent-1.9.0.tgz.drv",
   "/nix/store/2w490a8jq7n4k1ni1w1hmnmhz9dl6zh4-cargo-package-toml_datetime-0.6.11.drv",
   "/nix/store/2w60v363xbyvrlrf6g8l98ylbkics0m3-cargo-package-askama_derive-0.16.0.drv",
   "/nix/store/2w7nagspaqrrkj56s45p166grmr43d79-wasm-bindgen-shared-0.2.120.drv",
@@ -932,7 +931,6 @@
   "/nix/store/gwpl1kynyylc3zsdhf1s7dfp7yxnq323-cargo-package-idna-1.1.0.drv",
   "/nix/store/gxm5kw9n0i3hwhq1yyxpdv1hg6dj6qpz-cargo-package-nu-ansi-term-0.50.3.drv",
   "/nix/store/gy6cmgvjq42qrkgsa87zv18wsgjcndhr-cargo-package-strict-num-0.1.1.drv",
-  "/nix/store/gyd9snsg1rnwcqhfqk0808xilprlybcr-codex-unwrapped.drv",
   "/nix/store/gymb20rcavbk76lmyn64nscrnid4j6g0-cargo-package-unic-char-property-0.9.0.drv",
   "/nix/store/gzmv3kp45385l1291nksla6nvki3bp31-cargo-package-indexmap-2.14.1.drv",
   "/nix/store/h0bfnqyxfx1vp7ydk0qz0v3gdpzck88n-cargo-package-jni-macros-0.22.4.drv",
@@ -1088,6 +1086,7 @@
   "/nix/store/jhmi0y63k01cmahzpllgghgb4zqkcvy1-rustyline-14.0.0.drv",
   "/nix/store/ji7n27y68p9pcvhn4smgrbznq6qkzb8g-hm_ghosttyconfig.drv",
   "/nix/store/jj68f1qg52ngjcld4av9kw15sg7bbf7z-cargo-package-rav1e-0.8.1.drv",
+  "/nix/store/jj7vhyg4n63s83jc50l3z0maqwk0fga9-claude-tmux-warn.drv",
   "/nix/store/jkbkr7vl4f5nx1v478yqm75qbl9vpdzx-cargo-package-axum-macros-0.5.1.drv",
   "/nix/store/jlas12gfmjkvsn0xh6kr0hnqz1cfgap7-clap.drv",
   "/nix/store/jlilb7j273crkb64km0vkgrmimihlzg4-cargo-package-font-types-0.11.3.drv",
@@ -1413,6 +1412,7 @@
   "/nix/store/pg2hvdqf55v2r327bl5sr5qb4pfy7b1k-commandlinetools-mac_arm64-15859902_latest.zip.drv",
   "/nix/store/pi8is5ypd7ki8xbzhzhv1imqrx12jizs-aiosignal-1.4.0.drv",
   "/nix/store/pia196c64nqc5qkzbd58w66wzpzazlxb-cargo-package-async-process-2.5.0.drv",
+  "/nix/store/pisqf4jaqfa5ppbzzj4cavvya2vgx3d5-pi-src-with-lock.drv",
   "/nix/store/pj3y1hygks8sb4hm09gaykjx0lrj4r51-cargo-package-smallvec-1.15.2.drv",
   "/nix/store/pj4jw78fczzygai5g466b9i2kyx4w9av-cargo-package-memchr-2.8.0.drv",
   "/nix/store/pjsl19r9ci5accjb6cwdnvb2bb4bn74j-cargo-package-objc2-core-location-0.3.2.drv",
@@ -1598,6 +1598,7 @@
   "/nix/store/v5bc57f63n27l921698kk52g48dnvj20-cltv-nix.drv",
   "/nix/store/v5mg5mp4k591wgqzklqadlxd7iv48286-cargo-package-zvariant_utils-4.2.0.drv",
   "/nix/store/v5vp4ficmd13vcq4b7ysq8gbalcpzr7l-cargo-package-potential_utf-0.1.6.drv",
+  "/nix/store/v6ia70l1vcn9wmvmvn4pz6n9xyl7did4-codex-unwrapped.drv",
   "/nix/store/v8h3kn7wa566jljilq3py6c59ky23qjn-atoi_simd-0.17.0.drv",
   "/nix/store/v9klmidanhym6hczvc3h68bp8wxav9nk-removeReferencesToVendoredSourcesHook.drv",
   "/nix/store/v9nv19gaacsj1hzwnfi7q7c155wqxsgc-instability-0.3.10.drv",
@@ -1711,7 +1712,6 @@
   "/nix/store/xgcclygj9604h1dpvp4j3kjhdbnqynr7-python3-3.14.8-env.drv",
   "/nix/store/xhi8qzh5zkp3mjfck8vr9fnlfhkmay0j-quinn-proto-0.11.16.drv",
   "/nix/store/xirwxfsxjmdgv387kah22mgqiqqvkq55-cargo-package-toml-0.8.23.drv",
-  "/nix/store/xix1963f49nj8vs6w29qhz0gjrq0a511-claude-tmux-warn.drv",
   "/nix/store/xjr8smwncp95h94aarsmqq52hb8nvmz8-cargo-package-tokio-macros-2.7.2.drv",
   "/nix/store/xldyl538h9h2miknqylrbca3lks9m8lk-cargo-package-unicode-bidi-0.3.18.drv",
   "/nix/store/xlvkl1nisf09h9x08r9wfyg7pfqccawn-euclid-0.20.14.drv",
@@ -3514,7 +3514,7 @@
   "pdf-extract-0.12.0",
   "pebble-client-0.1.0",
   "pi-checkout",
-  "pi-coding-agent-1.9.0.tgz",
+  "pi-src-with-lock",
   "pico-args-0.5.0",
   "pillow-12.1.1",
   "platform-tools_r37.0.1-darwin.zip",
@@ -3704,7 +3704,7 @@
  ],
  "counts": {
   "notOnPublicCache": 4489,
-  "publishable": 3597,
+  "publishable": 3598,
   "buildTops": 1853
  }
 }
