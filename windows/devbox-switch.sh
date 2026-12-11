@@ -299,6 +299,37 @@ else
   exit 1
 fi
 
+# Before the first switch installs /etc/nix/nix.conf (and before Tailscale can
+# reach Attic peers), FlakeHub Cache already holds our prebuilt x86_64 packages
+# and devbox closure. Configure read-only FlakeHub Cache auth via NIX_CONFIG so
+# the first switch substitutes binaries instead of compiling from source.
+FLAKEHUB_NETRC="${FLAKEHUB_NETRC:-/var/lib/collective-bootstrap/flakehub-netrc}"
+FLAKEHUB_PUBLIC_KEYS="cache.flakehub.com-3:hJuILl5sVK4iKm86JzgdXW12Y2Hwd5G07qKtHTOcDCM= cache.flakehub.com-4:Asi8qIv291s0aYLyH6IOnr5Kf6+OF14WVjkE6t3xMio= cache.flakehub.com-5:zB96CRlL7tiPtzA9/WKyPkp3A2vqxqgdgyTVNGShPDU= cache.flakehub.com-6:W4EGFwAGgBj3he7c5fNh9NkOXw0PUVaxygCVKeuvaqU= cache.flakehub.com-7:mvxJ2DZVHn/kRxlIaxYNMuDG1OvMckZu32um1TadOR8= cache.flakehub.com-8:moO+OVS0mnTjBTcOUh2kYLQEd59ExzyoW1QgQ8XAARQ= cache.flakehub.com-9:wChaSeTI6TeCuV/Sg2513ZIM9i0qJaYsF+lZCXg0J6o= cache.flakehub.com-10:2GqeNlIp6AKp4EF2MVbE1kBOp9iBSyo0UPR9KoR0o1Y="
+configure_flakehub_cache() {
+  local age token dir
+  age="$(ssh-to-age -private-key -i "$KEY")" || return 1
+  token="$(SOPS_AGE_KEY="$age" sops decrypt --extract '["keys"]["flakehub"]["personal"]' "$SECRETS_FILE" 2>/dev/null)" || return 1
+  [ -n "$token" ] || return 1
+  dir="$(dirname "$FLAKEHUB_NETRC")"
+  mkdir -p "$dir"
+  (
+    umask 077
+    printf 'machine flakehub.com login flakehub password %s\nmachine api.flakehub.com login flakehub password %s\nmachine cache.flakehub.com login flakehub password %s\n' \
+      "$token" "$token" "$token" > "$FLAKEHUB_NETRC"
+  )
+  chmod 600 "$FLAKEHUB_NETRC" 2>/dev/null || true
+  export NIX_CONFIG="${NIX_CONFIG:+$NIX_CONFIG$'\n'}netrc-file = $FLAKEHUB_NETRC"$'\n'"extra-substituters = https://cache.flakehub.com?priority=45"$'\n'"extra-trusted-public-keys = $FLAKEHUB_PUBLIC_KEYS"
+}
+cleanup_flakehub_netrc() {
+  [ -n "${FLAKEHUB_NETRC:-}" ] && rm -f "$FLAKEHUB_NETRC" 2>/dev/null || true
+}
+trap cleanup_flakehub_netrc EXIT
+if configure_flakehub_cache; then
+  echo "[devbox] FlakeHub Cache configured for binary substitution on first switch."
+else
+  echo "[devbox] WARN: could not decrypt keys.flakehub.personal; continuing without FlakeHub Cache." >&2
+fi
+
 if [ ! -s "$HOME_DIR/.ssh/corp-github-key" ] && [ -f "$SECRETS_FILE" ]; then
   echo "[devbox] Materializing corp-github-key from sops..."
   export SECRETS_FILE

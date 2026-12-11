@@ -133,6 +133,44 @@ sops() { return 0; }
 token_case empty fail "" ""
 unset NIX_CONFIG
 
+# FlakeHub Cache bootstrap auth writes a 0600 netrc and appends cache.flakehub.com
+# to NIX_CONFIG without dropping prior entries (such as GitHub access-tokens).
+eval "$(sed -n '/^FLAKEHUB_PUBLIC_KEYS=/p; /^configure_flakehub_cache() {$/,/^}$/p' "$script")"
+declare -F configure_flakehub_cache >/dev/null
+flakehub_case() {
+  local name="$1" want="$2" netrc="$tmp/fh-$1.netrc" status
+  rm -f "$netrc"
+  set +e
+  NIX_CONFIG="access-tokens = github.com=ghp_TEST"
+  FLAKEHUB_NETRC="$netrc" KEY=/dev/null SECRETS_FILE=/dev/null configure_flakehub_cache
+  status=$?
+  set -e
+  if [ "$want" = pass ]; then
+    if [ "$status" -eq 0 ] && [ -f "$netrc" ] && \
+       grep -q '^machine cache.flakehub.com login flakehub password flakehub1_TEST$' "$netrc" && \
+       grep -q '^access-tokens = github.com=ghp_TEST$' <<<"$NIX_CONFIG" && \
+       grep -q '^extra-substituters = https://cache.flakehub.com?priority=45$' <<<"$NIX_CONFIG" && \
+       grep -q "^netrc-file = $netrc$" <<<"$NIX_CONFIG"; then
+      echo "ok   flakehub $name"
+    else
+      echo "FAIL flakehub $name: status=$status NIX_CONFIG='$NIX_CONFIG'"; failures=$((failures + 1))
+    fi
+  else
+    if [ "$status" -ne 0 ] && [ ! -e "$netrc" ] && [ "$NIX_CONFIG" = "access-tokens = github.com=ghp_TEST" ]; then
+      echo "ok   flakehub $name"
+    else
+      echo "FAIL flakehub $name: status=$status netrc_exists=$(test -e "$netrc" && echo yes || echo no)"; failures=$((failures + 1))
+    fi
+  fi
+}
+sops() { [ "${*: -2:1}" = '["keys"]["flakehub"]["personal"]' ] && echo flakehub1_TEST; }
+flakehub_case configured pass
+sops() { return 1; }
+flakehub_case undecryptable fail
+sops() { return 0; }
+flakehub_case empty fail
+unset NIX_CONFIG
+
 # cacophony-config registration is only a warning; a stubbed git supplies it.
 eval "$(sed -n '/^preflight_cacophony_registration() {$/,/^}$/p' "$script")"
 declare -F preflight_cacophony_registration >/dev/null
