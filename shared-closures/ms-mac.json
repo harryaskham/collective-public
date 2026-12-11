@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-11T00:22:56Z",
+ "generatedAt": "2026-12-11T10:22:03Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-af90b0c03814723e.tar",
-  "sha256": "af90b0c03814723e452e2f339abf25932a1727c00e95bf8d6ff0fa97f72f092b",
-  "bytes": 95569920
+  "asset": "shared-closure-ms-mac-cd653ca1fe583a92.tar",
+  "sha256": "cd653ca1fe583a929e46fe0705aafd29e01fcc68cf858ff116dcc4a5aba9df98",
+  "bytes": 95539200
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -190,6 +190,7 @@
   "/nix/store/34ajmk30ncykwnrbshbh4hrqkvdsikdp-cltv-desktop-server.drv",
   "/nix/store/34fka5h2h8a58ywh3idmwsqzwdfvismn-cargo-package-core-foundation-sys-0.8.7.drv",
   "/nix/store/34fy0ajgx0vf337b3n5prhs7377z0dlh-cargo-package-async-lock-3.5.0.drv",
+  "/nix/store/3580vpz1130qlrg82nwirfll0l5h28xz-pi-coding-agent-1.9.1.tgz.drv",
   "/nix/store/36131ycgy760ia5l06a45pxyk61vvl9y-cargo-package-reqwest-0.12.28.drv",
   "/nix/store/361vwbifsib0g8glm7whnrjscwq25mc1-waypipe-darwin-0.11.2-darwin.1.drv",
   "/nix/store/362lllsx6qdfj7qhjr84mjngqzn69bly-cargo-package-wayland-protocols-wlr-0.3.12.drv",
@@ -1412,7 +1413,6 @@
   "/nix/store/pg2hvdqf55v2r327bl5sr5qb4pfy7b1k-commandlinetools-mac_arm64-15859902_latest.zip.drv",
   "/nix/store/pi8is5ypd7ki8xbzhzhv1imqrx12jizs-aiosignal-1.4.0.drv",
   "/nix/store/pia196c64nqc5qkzbd58w66wzpzazlxb-cargo-package-async-process-2.5.0.drv",
-  "/nix/store/pisqf4jaqfa5ppbzzj4cavvya2vgx3d5-pi-src-with-lock.drv",
   "/nix/store/pj3y1hygks8sb4hm09gaykjx0lrj4r51-cargo-package-smallvec-1.15.2.drv",
   "/nix/store/pj4jw78fczzygai5g466b9i2kyx4w9av-cargo-package-memchr-2.8.0.drv",
   "/nix/store/pjsl19r9ci5accjb6cwdnvb2bb4bn74j-cargo-package-objc2-core-location-0.3.2.drv",
@@ -3514,7 +3514,7 @@
   "pdf-extract-0.12.0",
   "pebble-client-0.1.0",
   "pi-checkout",
-  "pi-src-with-lock",
+  "pi-coding-agent-1.9.1.tgz",
   "pico-args-0.5.0",
   "pillow-12.1.1",
   "platform-tools_r37.0.1-darwin.zip",
@@ -3703,8 +3703,8 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4489,
-  "publishable": 3598,
+  "notOnPublicCache": 4497,
+  "publishable": 3597,
   "buildTops": 1853
  }
 }
