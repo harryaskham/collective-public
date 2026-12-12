@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-12T00:46:07Z",
+ "generatedAt": "2026-12-12T03:15:42Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-c637f935211982f3.tar",
-  "sha256": "c637f935211982f37afe93ec890ddf1580db779cc1225c3e24adabfc2dccd250",
+  "asset": "shared-closure-ms-mac-e0296f5149bd7054.tar",
+  "sha256": "e0296f5149bd70545fa2ad4d1306ae9067c22aea9f944422593315af2aef37ac",
   "bytes": 93982720
  },
  "tops": [
@@ -291,7 +291,6 @@
   "/nix/store/4vgrd9jcf2n6m83yw710xbx3wcq5jcrx-cargo-package-windows-strings-0.4.2.drv",
   "/nix/store/4vk9xsnlmd32i6y2g90fvycm6qcpswn4-http-body-util-0.1.4.drv",
   "/nix/store/4vx7rzn7xmr7w8l1mi1wzwln0sijacjy-cargo-package-wasm-bindgen-shared-0.2.118.drv",
-  "/nix/store/4wi4px14vhal5lqc075a2s11vxn759bp-codex-unwrapped.drv",
   "/nix/store/4wyrsa0k8qsfxap6zw8m8963v0qkf03c-cargo-package-webview2-com-0.38.2.drv",
   "/nix/store/4xfq5wf16wg2bdpial19l38417l2hz3k-cargo-package-hashbrown-0.17.1.drv",
   "/nix/store/4xmjd99bpahywylhh3psyajzrzgiddg2-cargo-package-jni-sys-0.4.1.drv",
@@ -1271,6 +1270,7 @@
   "/nix/store/m003ha63q9x0rx9xh4cw703g18ci6rp6-cargo-package-rand-0.9.3.drv",
   "/nix/store/m1c1n35pgnaczqd1l12mf3q73gdya5l7-ref-cast-impl-1.0.26.drv",
   "/nix/store/m1kcczd1p88g31ff78kf56932p194l66-cargo-package-winapi-x86_64-pc-windows-gnu-0.4.0.drv",
+  "/nix/store/m25ir4jnm32xrc9c3gkr5hdc61c891dc-codex-unwrapped.drv",
   "/nix/store/m2qavl2xl5msc0vsdrjb96lbfizmnhs2-objc2-0.5.2.drv",
   "/nix/store/m2r0dkamibfdb9ff1blpczzrmf9ds3rn-cargo-package-calloop-0.13.0.drv",
   "/nix/store/m2v60x5q42g1xkrvmhndz1wibfq7az5q-cargo-package-zerocopy-derive-0.8.48.drv",
