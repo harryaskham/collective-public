@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-12T09:55:11Z",
+ "generatedAt": "2026-12-12T12:24:12Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-3359370c88e151d7.tar",
-  "sha256": "3359370c88e151d7ff74d6ca9144cf0f97e1507df25d944447d7b715a2c3a984",
-  "bytes": 95549440
+  "asset": "shared-closure-ms-mac-5f49fcaf6bfc00ad.tar",
+  "sha256": "5f49fcaf6bfc00ad4ea18f9dc7626814d52c148392f38da017bd338b3abb45ff",
+  "bytes": 95580160
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -1112,6 +1112,7 @@
   "/nix/store/k0lrx2xmdckv51scd5s3h06aj63k1y3j-cargo-package-fallible-streaming-iterator-0.1.9.drv",
   "/nix/store/k0vhh6dg4byby2rcx96sq12sxii7j6zr-cargo-package-windows_i686_gnullvm-0.53.1.drv",
   "/nix/store/k1njla5s254hzvjy23h0djbq93q4ggvl-cargo-package-renderdoc-sys-1.1.0.drv",
+  "/nix/store/k2irbg5qgxrrfbksgqwmfdghni8i1z47-pi-src-with-lock.drv",
   "/nix/store/k2xxhakl6l260ax753ayd5a0j18g04k8-cargo-package-thiserror-impl-2.0.18.drv",
   "/nix/store/k3k1jwcdmqzyv7hcq4y7wl32pz6gf2fc-cargo-package-webpki-roots-1.0.9.drv",
   "/nix/store/k3pyfih0wbq9a4gnsz66jq35w0af5v8f-cargo-package-signal-hook-0.3.18.drv",
@@ -1456,7 +1457,6 @@
   "/nix/store/q8i7v44asz2vv1mr507hbg44kx077wz0-cargo-package-foldhash-0.2.0.drv",
   "/nix/store/q93blyggqcl9x0ss74j0j3s45aj5zjsv-hm_.agdadefaults.drv",
   "/nix/store/q997w2xcwfv1smimf5bxc2gkwm10f8yz-cargo-package-hermit-abi-0.5.2.drv",
-  "/nix/store/q9nxlr0jinx747mnp8mvnn26lqfzrbgv-pi-coding-agent-1.10.0.tgz.drv",
   "/nix/store/qa00fmf4138rnwbmrzs0jw6fyarmca7l-python3.14-fabric-3.2.3.drv",
   "/nix/store/qbdhxymrg1alwa11wgxwyv12jgbdvm2p-claude-tmux-warn.drv",
   "/nix/store/qchw1yjlgrswxdpbhd01l1cazlk8lxp8-cargo-package-windows-result-0.4.1.drv",
@@ -3516,7 +3516,7 @@
   "pdf-extract-0.12.0",
   "pebble-client-0.1.0",
   "pi-checkout",
-  "pi-coding-agent-1.10.0.tgz",
+  "pi-src-with-lock",
   "pico-args-0.5.0",
   "pillow-12.1.1",
   "platform-tools_r37.0.1-darwin.zip",
@@ -3706,7 +3706,7 @@
  ],
  "counts": {
   "notOnPublicCache": 4482,
-  "publishable": 3580,
+  "publishable": 3581,
   "buildTops": 1854
  }
 }
