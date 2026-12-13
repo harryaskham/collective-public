@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-13T18:57:16Z",
+ "generatedAt": "2026-12-13T19:06:53Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-2919342f0e3d9cdb.tar",
-  "sha256": "2919342f0e3d9cdbad901a67cd2675218288da9ee5569d0a2e1ecd0f8b0f5661",
+  "asset": "shared-closure-ms-mac-65243b9a95520282.tar",
+  "sha256": "65243b9a955202820c384dcfde98cc472a401a552a57603b99226b97115663c7",
   "bytes": 93429760
  },
  "tops": [
