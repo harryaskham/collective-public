@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-16T16:14:24Z",
+ "generatedAt": "2026-12-16T23:36:12Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-0c1c8ed0b2914d17.tar",
-  "sha256": "0c1c8ed0b2914d17e6d1614e08ec73a0a0c6f9218a7048cb48b877860197993f",
-  "bytes": 102696960
+  "asset": "shared-closure-ms-mac-fd2b9a7c71cb1f92.tar",
+  "sha256": "fd2b9a7c71cb1f9248b974be112bfe7fd01a47bfe3b22d43f96cac7d5511bff6",
+  "bytes": 102707200
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -568,6 +568,7 @@
   "/nix/store/9vv66538x2gvbk52bakn6bmb280llqdc-cargo-package-event-listener-5.4.2.drv",
   "/nix/store/9wiyd9l2myfgv1hkxhb3v5jm7x7mc4mc-cargo-package-hashbrown-0.12.3.drv",
   "/nix/store/9x0gifqizx2yicbb19k9avh70g1pi5wr-swy-vnc.drv",
+  "/nix/store/9xj0dgzxsjbkawc71haxh4fqzps61kn5-agent-utils-durable-extensions.drv",
   "/nix/store/9xq4fvza1mdvm2hi6yivnj270fd2j6dr-cargo-package-objc2-app-kit-0.3.2.drv",
   "/nix/store/9y966cmwlzd27hld06d1b65lmi1wb9ph-cargo-package-parking-2.2.1.drv",
   "/nix/store/9yicwb0lksbl1pmik3pmyprxz2cg0z57-cargo-package-window-vibrancy-0.6.0.drv",
@@ -891,7 +892,6 @@
   "/nix/store/glkwjdd0fqis3mdb3syklvr920vj6cb1-cargo-package-gix-glob-0.24.0.drv",
   "/nix/store/glv1f0qir3wj5fsrk7bkfsvfnm7i3bn5-cargo-package-windows-future-0.2.1.drv",
   "/nix/store/gmwj3h32q1ckl4w6lpaq06hsh9918mry-cargo-package-y4m-0.8.0.drv",
-  "/nix/store/gnhggdqw7ykz2gv3bsdcz2jbg55a0x78-claude-tmux-warn.drv",
   "/nix/store/gnp01jm81h39aqrhfl55rz96ddhz1v5n-hyper-1.11.0.drv",
   "/nix/store/gp2fginy5iz4q6bl01fhx4cfkl08r2hb-cargo-package-gix-validate-0.11.2.drv",
   "/nix/store/gp3m9zx3mycnc52la46y55yli0mmw311-cargo-package-form_urlencoded-1.2.2.drv",
@@ -1511,7 +1511,6 @@
   "/nix/store/s1829sbhrgvgqpbcq6hvcnirq3fvliwn-nix-flake-switch.drv",
   "/nix/store/s1a3566vddiqz5qg0lafys9n8nk3n136-ps-sudo.drv",
   "/nix/store/s1vbhk5b62qyd41iqs3fzq3sgw4dbgnw-cargo-package-arrayvec-0.7.8.drv",
-  "/nix/store/s2125fwc5kxpyg446pkn9ycvq6p2zwpx-agent-utils-durable-extensions.drv",
   "/nix/store/s2c4n0n57lfs4p8rnad8k6w0als6c9jf-cargo-package-slab-0.4.12.drv",
   "/nix/store/s2hg815ng0ndaawg9rrbmh2v4nybdnnf-cargo-package-quick-error-2.0.1.drv",
   "/nix/store/s3nvszaly5pc5zjxbp8mgndnp0zslphb-tmux-mux-delete.drv",
@@ -1565,6 +1564,7 @@
   "/nix/store/v1xxxvidy783n9n2bkca9s0wgx5h8985-cargo-package-gix-trace-0.1.20.drv",
   "/nix/store/v3b9xkvvxd2r3b7gbfz3lir9vv56fmi3-cargo-package-zeroize-1.9.0.drv",
   "/nix/store/v3dxp7rc76fckflnkk6pclklvvsmsb23-cargo-package-wgpu-naga-bridge-30.0.1.drv",
+  "/nix/store/v45synzcrvfh1936bfzlnlc7n9lhfix5-claude-tmux-warn.drv",
   "/nix/store/v58gipipn6qkcfz09nq36rqim90j6av1-cargo-package-pest-2.9.2.drv",
   "/nix/store/v5bc57f63n27l921698kk52g48dnvj20-cltv-nix.drv",
   "/nix/store/v5mg5mp4k591wgqzklqadlxd7iv48286-cargo-package-zvariant_utils-4.2.0.drv",
