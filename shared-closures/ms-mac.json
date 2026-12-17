@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-17T11:55:42Z",
+ "generatedAt": "2026-12-17T21:27:29Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-5a7dc5e0e3ff039c.tar",
-  "sha256": "5a7dc5e0e3ff039c5d4562a2a1b763ce75f5c95d64b4eba31c79cc7f51f72fd7",
-  "bytes": 102727680
+  "asset": "shared-closure-ms-mac-5404257786c40e8c.tar",
+  "sha256": "5404257786c40e8cfac6570bcaf28c66bb4f19ed3f68a6b5d358cc8f2b1e2381",
+  "bytes": 102737920
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -1257,6 +1257,7 @@
   "/nix/store/mhf3dk669lxrlcp1jixvc0cjindbrz53-cltv-template.drv",
   "/nix/store/mj409rd7d35373kwg6ibkyvnyvyij7mc-cargo-package-crossbeam-channel-0.5.16.drv",
   "/nix/store/mjjfx43vbjkfw4ri4n4ixf27p19h2lhy-cargo-package-wit-parser-0.244.0.drv",
+  "/nix/store/mk5bhb0ndmvyly34qjcxiz8rxfima384-agent-utils-durable-extensions.drv",
   "/nix/store/mkc7shxzlivrk30mrbg6k2y6azxdld4n-etc-collective-daemon.conf.drv",
   "/nix/store/ml32zsamzfrnhjmhp85wy09rgqyb7mgi-cargo-package-zbus_names-3.0.0.drv",
   "/nix/store/mmfyvkd8884pz0p0j2b6l1fa0w6yxj0b-cargo-package-glob-0.3.4.drv",
@@ -1314,7 +1315,6 @@
   "/nix/store/nc94v5rxg9a2q0ybx6yfa2xkyjhqif2q-cargo-package-libredox-0.1.25.drv",
   "/nix/store/ncipzscpjadsqsfl68vrmgjhkadliha2-cargo-package-tauri-winres-0.3.6.drv",
   "/nix/store/ncps7lxw71wkwbasxbdfhsfrfc3hc5nz-cargo-package-profiling-procmacros-1.0.17.drv",
-  "/nix/store/nffmmcm56z3x4jkszc588ds5k02ckw36-agent-utils-durable-extensions.drv",
   "/nix/store/nfg65jr5ax2inarn2imrrnp9cwcmk1ya-cargo-package-windows_x86_64_msvc-0.42.2.drv",
   "/nix/store/nflkfiwhrrnahr3vf4b1qr07ydmw2ywq-cargo-package-icu_locale_core-2.3.0.drv",
   "/nix/store/nfrh8b2743c47rq5ypsj1j2ffnk4ncqn-cltv-system.drv",
