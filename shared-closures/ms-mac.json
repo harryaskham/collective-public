@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-16T23:36:12Z",
+ "generatedAt": "2026-12-17T11:55:42Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-fd2b9a7c71cb1f92.tar",
-  "sha256": "fd2b9a7c71cb1f9248b974be112bfe7fd01a47bfe3b22d43f96cac7d5511bff6",
-  "bytes": 102707200
+  "asset": "shared-closure-ms-mac-5a7dc5e0e3ff039c.tar",
+  "sha256": "5a7dc5e0e3ff039c5d4562a2a1b763ce75f5c95d64b4eba31c79cc7f51f72fd7",
+  "bytes": 102727680
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -568,7 +568,6 @@
   "/nix/store/9vv66538x2gvbk52bakn6bmb280llqdc-cargo-package-event-listener-5.4.2.drv",
   "/nix/store/9wiyd9l2myfgv1hkxhb3v5jm7x7mc4mc-cargo-package-hashbrown-0.12.3.drv",
   "/nix/store/9x0gifqizx2yicbb19k9avh70g1pi5wr-swy-vnc.drv",
-  "/nix/store/9xj0dgzxsjbkawc71haxh4fqzps61kn5-agent-utils-durable-extensions.drv",
   "/nix/store/9xq4fvza1mdvm2hi6yivnj270fd2j6dr-cargo-package-objc2-app-kit-0.3.2.drv",
   "/nix/store/9y966cmwlzd27hld06d1b65lmi1wb9ph-cargo-package-parking-2.2.1.drv",
   "/nix/store/9yicwb0lksbl1pmik3pmyprxz2cg0z57-cargo-package-window-vibrancy-0.6.0.drv",
@@ -1315,6 +1314,7 @@
   "/nix/store/nc94v5rxg9a2q0ybx6yfa2xkyjhqif2q-cargo-package-libredox-0.1.25.drv",
   "/nix/store/ncipzscpjadsqsfl68vrmgjhkadliha2-cargo-package-tauri-winres-0.3.6.drv",
   "/nix/store/ncps7lxw71wkwbasxbdfhsfrfc3hc5nz-cargo-package-profiling-procmacros-1.0.17.drv",
+  "/nix/store/nffmmcm56z3x4jkszc588ds5k02ckw36-agent-utils-durable-extensions.drv",
   "/nix/store/nfg65jr5ax2inarn2imrrnp9cwcmk1ya-cargo-package-windows_x86_64_msvc-0.42.2.drv",
   "/nix/store/nflkfiwhrrnahr3vf4b1qr07ydmw2ywq-cargo-package-icu_locale_core-2.3.0.drv",
   "/nix/store/nfrh8b2743c47rq5ypsj1j2ffnk4ncqn-cltv-system.drv",
@@ -1552,6 +1552,7 @@
   "/nix/store/sv7qk1fj6zrl3pgs7qq87rrwb7v7s98i-cargo-package-instant-0.1.13.drv",
   "/nix/store/swb5pjxdjd5fldp0w97akba45gycsqx6-cargo-package-camino-1.2.5.drv",
   "/nix/store/swss9gcw42y3agp2dcgcl0p020kzm9jy-cosmux.drv",
+  "/nix/store/sx5xqf6i3zaz76fpw0glzxvv5xpi6qd7-python3-3.14.8-env.drv",
   "/nix/store/sxbaxdvlw11z8spvjfh19kf5j391wl64-cargo-package-paste-1.0.15.drv",
   "/nix/store/sycc7ay19zigpnvdc2hajr9ngk93n0i7-cargo-package-phf_codegen-0.13.1.drv",
   "/nix/store/syd9b9xhsc3prwpqfa45pzsb177z7mh0-cargo-package-rand_pcg-0.10.2.drv",
@@ -1564,7 +1565,6 @@
   "/nix/store/v1xxxvidy783n9n2bkca9s0wgx5h8985-cargo-package-gix-trace-0.1.20.drv",
   "/nix/store/v3b9xkvvxd2r3b7gbfz3lir9vv56fmi3-cargo-package-zeroize-1.9.0.drv",
   "/nix/store/v3dxp7rc76fckflnkk6pclklvvsmsb23-cargo-package-wgpu-naga-bridge-30.0.1.drv",
-  "/nix/store/v45synzcrvfh1936bfzlnlc7n9lhfix5-claude-tmux-warn.drv",
   "/nix/store/v58gipipn6qkcfz09nq36rqim90j6av1-cargo-package-pest-2.9.2.drv",
   "/nix/store/v5bc57f63n27l921698kk52g48dnvj20-cltv-nix.drv",
   "/nix/store/v5mg5mp4k591wgqzklqadlxd7iv48286-cargo-package-zvariant_utils-4.2.0.drv",
@@ -1638,6 +1638,7 @@
   "/nix/store/wiwljaf87ia1qi7nz7dhx8bhgbs425q8-cargo-package-core2-0.4.0.drv",
   "/nix/store/wk3ij11plynz8nbzz1qd0ihjvjfrfgc1-cargo-package-zune-jpeg-0.5.15.drv",
   "/nix/store/wknwfhdq7yj1y7h3kxpj4sg9q44sx3s1-cargo-package-futures-channel-0.3.32.drv",
+  "/nix/store/wl7mvlicgwrdj74wnxkd0mxhk9c5c9q7-source.drv",
   "/nix/store/wnvmywkhni23fmprz6ngk7skgvaaki87-cargo-package-dirs-sys-0.5.0.drv",
   "/nix/store/wq3cdkkgj3jliw9a4vcilspxc29z297a-switch-to-termux.drv",
   "/nix/store/wq7np6accsp4ifkin07wbxdvya5y014g-cargo-package-bit_field-0.10.3.drv",
@@ -1699,6 +1700,7 @@
   "/nix/store/xwigcbc1c43yc57xj92cq95w0xx06bis-cargo-package-gix-date-0.13.0.drv",
   "/nix/store/xwlfhlfakg8wi10cazvynz7ghd68a65l-cargo-package-palette_derive-0.7.7.drv",
   "/nix/store/xx3pwn6s6jwxpv52s4nnfj7j9kx4sy2q-cargo-package-arbitrary-1.4.2.drv",
+  "/nix/store/xxj2cmqh4ag921146s3q68cybakn9n78-claude-tmux-warn.drv",
   "/nix/store/xxvzm4zfc95b5sgiqjw1kkw1ify6y5ng-favourite-wallpaper.drv",
   "/nix/store/xys4zr13m70k9apcj9igrlnnwm46nsqm-cargo-package-wgpu-core-30.0.0.drv",
   "/nix/store/xz15dgi1svhgwwz59mj5l7cib19zxyns-cargo-package-proc-macro-crate-1.3.1.drv",
@@ -3629,8 +3631,8 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4355,
+  "notOnPublicCache": 4357,
   "publishable": 3494,
-  "buildTops": 1816
+  "buildTops": 1818
  }
 }
