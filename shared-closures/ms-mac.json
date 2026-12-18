@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-18T11:33:39Z",
+ "generatedAt": "2026-12-18T21:21:28Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-1dbed381e0e01c61.tar",
-  "sha256": "1dbed381e0e01c617230d75f21c02289241b3ff1549c42b3b891907e74a10c36",
-  "bytes": 102737920
+  "asset": "shared-closure-ms-mac-aeb1585616b6665d.tar",
+  "sha256": "aeb1585616b6665d616dbe08f438c11f8830a6f7ccde368db54c9b6b7830ca64",
+  "bytes": 102758400
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -671,7 +671,6 @@
   "/nix/store/bn3cajpjydvvfvqwxmik3bsxcscddvk7-cargo-package-edtui-0.11.7.drv",
   "/nix/store/bnq32pbz9sbrxmnmm29bnm22578ixi8a-cargo-package-strum_macros-0.28.0.drv",
   "/nix/store/bnsav6qfdkhj37gj4dbhcaq14p1g91ia-cargo-package-jiff-static-0.2.28.drv",
-  "/nix/store/bp63qjvrpvpkwwwlxv0xx5201jrjs6yw-agent-utils-durable-extensions.drv",
   "/nix/store/bpfywmj7jy9qjbfkl4d7sq1j0ggp8xzb-cargo-package-alsa-sys-0.3.1.drv",
   "/nix/store/bpjclm73ra8rmj6zbysv43f1r9l9lwvv-cargo-package-wasm-bindgen-futures-0.4.71.drv",
   "/nix/store/bplx2gmvsmrgvqbxk374w7iw4sj3k3ra-cargo-package-serde_with_macros-3.22.0.drv",
@@ -1117,6 +1116,7 @@
   "/nix/store/kcjxqa8n0v6ag55jpmpzbaawc21gvnmj-cargo-package-clap_lex-1.1.0.drv",
   "/nix/store/kcsgy8192g1pfz7i2w6anvnr73p3ih9x-clap_derive-4.6.7.drv",
   "/nix/store/kczd7za3cazb4v2y82lgyb3yym9jxb6p-coremidi-sys-3.2.0.drv",
+  "/nix/store/kf1l2f5qw3zqr39k69ps1662fgjzh7nl-agent-utils-durable-extensions.drv",
   "/nix/store/kf7v0acpjz5469rylgp3cx4xvqc61amk-cargo-package-gix-config-value-0.17.2.drv",
   "/nix/store/kfcwrcv0667xdg9aqvd7071g5s1v2xhd-cargo-package-pango-0.18.3.drv",
   "/nix/store/kg09xf1sl47mlhkcnmk8m3003rrlwniv-cc-1.2.61.drv",
