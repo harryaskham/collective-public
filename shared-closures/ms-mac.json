@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-18T21:21:28Z",
+ "generatedAt": "2026-12-19T11:01:55Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-aeb1585616b6665d.tar",
-  "sha256": "aeb1585616b6665d616dbe08f438c11f8830a6f7ccde368db54c9b6b7830ca64",
+  "asset": "shared-closure-ms-mac-b970d7da04b6762a.tar",
+  "sha256": "b970d7da04b6762af961d847b85ff665658f21fe341bb563535227e5397df08b",
   "bytes": 102758400
  },
  "tops": [
@@ -717,6 +717,7 @@
   "/nix/store/cjfv8pgskhl3ahnn8b32ik95hyjl03mg-cargo-package-either-1.15.0.drv",
   "/nix/store/ck9l2c40zg90fcjdj5i1091iq2rmv9gc-cargo-package-kqueue-sys-1.0.4.drv",
   "/nix/store/ckd0qmmi75c60r5sq5s88mv033qjp2ff-cargo-package-parking_lot_core-0.9.12.drv",
+  "/nix/store/ckp8j05z2agv02pig4ic5x2g99nqik3s-agent-utils-durable-extensions.drv",
   "/nix/store/cm389jdxwws2pwkgp60ddrala8cwpq6z-cargo-package-serial-core-0.4.0.drv",
   "/nix/store/cm4gv79qkmfcqvgspbfh0a0k2cjvlkik-cargo-package-clap_derive-4.6.4.drv",
   "/nix/store/cn9n6daz91myg7md74zqwsl5195ymml8-cargo-package-gdkwayland-sys-0.18.2.drv",
@@ -730,6 +731,7 @@
   "/nix/store/cv3ajzdcy1k33fdfjnj89zdmxxb3jhjy-cargo-package-globset-0.4.20.drv",
   "/nix/store/cv7li5f9xpapnckhhqaq83n4ri6svin3-cltv-nix-eval-system.drv",
   "/nix/store/cv90s9i7fg5jw65sj1y5vky30194a4za-cargo-package-wit-bindgen-core-0.51.0.drv",
+  "/nix/store/cvwmvasv2smn6fdd698h84280rz1qdvp-source.drv",
   "/nix/store/cvzxrw7l7gaan1zmvsrfxjd24viwi716-include_dir_macros-0.7.4.drv",
   "/nix/store/cwd4291vyzjv4ydyzc3qsx9bj0pjlyn9-cargo-package-redox_users-0.5.2.drv",
   "/nix/store/cwibav23fx9csic1m09y1sn5jvc3i8iv-cargo-package-zune-core-0.5.1.drv",
@@ -1116,7 +1118,6 @@
   "/nix/store/kcjxqa8n0v6ag55jpmpzbaawc21gvnmj-cargo-package-clap_lex-1.1.0.drv",
   "/nix/store/kcsgy8192g1pfz7i2w6anvnr73p3ih9x-clap_derive-4.6.7.drv",
   "/nix/store/kczd7za3cazb4v2y82lgyb3yym9jxb6p-coremidi-sys-3.2.0.drv",
-  "/nix/store/kf1l2f5qw3zqr39k69ps1662fgjzh7nl-agent-utils-durable-extensions.drv",
   "/nix/store/kf7v0acpjz5469rylgp3cx4xvqc61amk-cargo-package-gix-config-value-0.17.2.drv",
   "/nix/store/kfcwrcv0667xdg9aqvd7071g5s1v2xhd-cargo-package-pango-0.18.3.drv",
   "/nix/store/kg09xf1sl47mlhkcnmk8m3003rrlwniv-cc-1.2.61.drv",
@@ -1142,6 +1143,7 @@
   "/nix/store/kpjr20dk69mlfkc7xirxaa4l3g07890i-cargo-package-iana-time-zone-0.1.65.drv",
   "/nix/store/kpm30ljf8wx23lcy9gj5nqsgba1ci1i0-cargo-package-objc2-core-image-0.2.2.drv",
   "/nix/store/krd1ys8am1s2682l93fqzm2vazh80c84-cargo-package-image-webp-0.2.4.drv",
+  "/nix/store/krx6w1ca5l8yk9fjq9r7xf9j356sgc2m-claude-tmux-warn.drv",
   "/nix/store/kvjiv82k4qg4wxqjb2xfyd8jry1ajmbl-zlib-rs-0.6.9.drv",
   "/nix/store/kvw2dnwk68hslhj0xvrrgmd66khfzs1y-cltv-repl.drv",
   "/nix/store/kwna52s5f1q6lb85n7qaql6imd8m6m5k-cargo-package-option-ext-0.2.0.drv",
@@ -1784,7 +1786,6 @@
   "/nix/store/zb424mcmn0q08yj1da5mym8j0k860pg7-cargo-package-matchers-0.2.0.drv",
   "/nix/store/zbgfbbvg9ds2vlh6hm8ws1pvyh8aij2k-cargo-package-serde_derive-1.0.228.drv",
   "/nix/store/zcncrqwj3w7ksakydzh3k68bjif5magq-cargo-package-gix-filter-0.25.0.drv",
-  "/nix/store/zd94z79i8nc1z2zjlavhmiszccfjpnq9-claude-tmux-warn.drv",
   "/nix/store/zds7k9r2krbqbpl7pdiimv7ampbi2fm6-cargo-package-rust-embed-utils-8.11.0.drv",
   "/nix/store/zg0sb6bkgi6r3wvll4424x03fiv8s2kc-sops-sudo-ni.drv",
   "/nix/store/zgcqk4m2cxaaxr5k2dyr96cwf5bk7kq0-zerocopy-derive-0.8.62.drv",
@@ -3631,8 +3632,8 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4357,
-  "publishable": 3494,
-  "buildTops": 1818
+  "notOnPublicCache": 4359,
+  "publishable": 3495,
+  "buildTops": 1819
  }
 }
