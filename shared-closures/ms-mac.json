@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-19T20:27:16Z",
+ "generatedAt": "2026-12-20T11:02:18Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-72701ec66f93296b.tar",
-  "sha256": "72701ec66f93296b22711286f006ff470a6b176b330cf5fcc3d95521d6904e83",
+  "asset": "shared-closure-ms-mac-6d7a926d328b89f7.tar",
+  "sha256": "6d7a926d328b89f7799736c1fd35fdca55b497841ae37aa67f1217030a5352ea",
   "bytes": 102891520
  },
  "tops": [
@@ -437,6 +437,7 @@
   "/nix/store/7kgn5q728qbckmppqjh50y057zcgpfh2-google-chrome-stable.drv",
   "/nix/store/7kjz30kz9v25siyyzmrkpqsh2gqwzhc5-hm_.gtkrc2.0.drv",
   "/nix/store/7lqzxiz0h4r5s5c8qd267081qj1rppsa-wasm-bindgen-futures-0.4.70.drv",
+  "/nix/store/7lxc1d9g0107kd0v7wjlgqvn7s5md85r-agent-utils-durable-extensions.drv",
   "/nix/store/7m9pw8y6jk5gx433bg3vgh4r7ani38xk-cargo-package-smol_str-0.2.2.drv",
   "/nix/store/7mam5cffvc2wcqg7dvndgwl3cmbb4766-cargo-package-futures-util-0.3.34.drv",
   "/nix/store/7msiaxx9gkikv2q3nibgq871zc1lz25m-cargo-package-owned_ttf_parser-0.25.1.drv",
@@ -763,7 +764,6 @@
   "/nix/store/d977c9jdb81q9yzwjra01awbsbc1yx0f-cargo-package-foreign-types-0.5.0.drv",
   "/nix/store/d9s2zs8p18liidy56bacbm7r18r6xfsf-cargo-package-windows-targets-0.42.2.drv",
   "/nix/store/daqmjf1i8mrd6hpn5bni73dj1jyprd61-cargo-package-objc2-0.6.4.drv",
-  "/nix/store/db9naj6b1v8qfiksfb48mi5v7adbbfpy-agent-utils-durable-extensions.drv",
   "/nix/store/dch71rqzmnq1b2rk1928378r6dbhg8ih-cargo-package-unarray-0.1.4.drv",
   "/nix/store/ddvvm95h8895gbaygrs80a0lyir7jgjs-cargo-package-memchr-2.8.3.drv",
   "/nix/store/dgflsqw82csda70hp90bhpg06ffazq6d-cargo-package-tinystr-0.8.4.drv",
