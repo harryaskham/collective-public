@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-20T20:44:39Z",
+ "generatedAt": "2026-12-21T13:15:40Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-f0b0c97c4cbc8143.tar",
-  "sha256": "f0b0c97c4cbc8143b9ca5a2aef7c663083f71f72536c5f236c1ecce5c7e9810f",
-  "bytes": 102891520
+  "asset": "shared-closure-ms-mac-ff2512758575c78c.tar",
+  "sha256": "ff2512758575c78c7c96292c514887446e2813c5660b383d2abf0843f83f7a2b",
+  "bytes": 102901760
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -616,7 +616,6 @@
   "/nix/store/ap9gga3ql6av7q542nbhvsi1f6x1zr4j-fast-macos.drv",
   "/nix/store/apcvc4kz0fp65w5sl4m96n7m5d219767-rustls-0.23.45.drv",
   "/nix/store/aphrz2wwlp91av95by6476flw21krhjp-cargo-package-alsa-0.9.1.drv",
-  "/nix/store/as04360xwg38hz00wmr4azvvxzl1c504-agent-utils-durable-extensions.drv",
   "/nix/store/as3yqqw58s6qqxbjix88bgsxfv1czhjg-cargo-package-simd_helpers-0.1.0.drv",
   "/nix/store/as93fv4fa2ac51wxg9fb3ip9xnfmzn84-cargo-package-toml_edit-0.19.15.drv",
   "/nix/store/asbhlcw3440j58d353hnykczld4anv4z-cargo-package-either-1.18.0.drv",
@@ -867,6 +866,7 @@
   "/nix/store/g6ywp5kh88f4yb62r1p0ckl35p34dnyf-cargo-package-wasm-bindgen-0.2.117.drv",
   "/nix/store/g7vqbz1hjprh56nnsfznwg1sxxij9am2-cargo-package-libfuzzer-sys-0.4.12.drv",
   "/nix/store/g9b5a0rqy0jrrnrqfbdg2wyxl94ppsx0-cargo-package-jiff-tzdb-platform-0.1.3.drv",
+  "/nix/store/g9pgxgcq1b2s3ixv360bdxqm8c1bpnf8-agent-utils-durable-extensions.drv",
   "/nix/store/ga60rx2b2p8r01hpmxy433ayxz0rmlrb-cargo-package-skrifa-0.44.0.drv",
   "/nix/store/gapqxr6x6ar7z7baj06jlpz94w1rd7w6-cargo-package-dirs-6.0.0.drv",
   "/nix/store/gaq4f2n2gzamk3rs6hj6wwmzzn6wzpr0-cargo-package-gix-status-0.25.0.drv",
