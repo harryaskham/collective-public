@@ -10,7 +10,7 @@ let
   mkOption = lib.mkOption;
   darwinOpenTerminal = lib.concatStringsSep " " [
     ''display="$(yabai -m query --displays --display 2>/dev/null | jq -r '.index // empty')";''
-    ''rule_label="ghostty-alt-enter-$$";''
+    ''rule_label="ghostty-alt-shift-enter-$$";''
     ''rule_added=0;''
     ''if [ -n "$display" ] && yabai -m rule --add --one-shot label="$rule_label" app="^Ghostty$" display="^$display"; then rule_added=1; fi;''
     ''if ! osascript''
@@ -219,7 +219,7 @@ in rec {
         moveWindowDown = runs "move down";
         moveWindowLeft = runs "move left";
         moveWindowRight = runs "move right";
-        openTerminal = runs ''exec "alacritty"'';
+        openTerminal = runs ''exec "ghostty || kitty || xterm"'';
         openLauncher = runs ''exec "rofi -show combi"'';
         reloadConfig = runs "reload";
         floatCurrent = runs "floating toggle";
@@ -261,7 +261,7 @@ in rec {
         moveWindowDown = runs "move down";
         moveWindowLeft = runs "move left";
         moveWindowRight = runs "move right";
-        openTerminal = runs ''exec "kitty || xterm"'';
+        openTerminal = runs ''exec "ghostty || kitty || xterm"'';
         openLauncher = runs ''exec "rofi -show combi"'';
         reloadConfig = runs "reload";
         floatCurrent = runs "floating toggle";
@@ -319,7 +319,7 @@ in rec {
         moveWindowDown = runs "movewindow, d";
         moveWindowLeft = runs "movewindow, l";
         moveWindowRight = runs "movewindow, r";
-        openTerminal = runs ''exec, kitty || xterm'';
+        openTerminal = runs ''exec, ghostty || kitty || xterm'';
         openLauncher = runs ''exec, rofi -show combi'';
         reloadConfig = runs "exec, hyprctl reload";
         floatCurrent = runs "togglefloating";
@@ -394,6 +394,7 @@ in rec {
     i3 = "${binding.mkGesture.libinput bg.gesture} i3-msg ${lib.escapeShellArg (toCommand "i3" bg.cmd)}";
   }.${wm};
   workspaceStepScript = builtins.readFile ./wm-workspace-step.sh;
+  openSuplexScript = builtins.readFile ./wm-open-suplex.sh;
   toConfig = impl;
   toi3Config = toConfig "i3";
   toSwayConfig = toConfig "sway";
