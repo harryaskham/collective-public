@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-22T12:56:05Z",
+ "generatedAt": "2026-12-22T22:14:50Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-8f1d1c39bf2b1b41.tar",
-  "sha256": "8f1d1c39bf2b1b415d23bd96ef33ca4ee85ddc369393efa95cd24f7426545f94",
-  "bytes": 103249920
+  "asset": "shared-closure-ms-mac-4b95de2de4dfba91.tar",
+  "sha256": "4b95de2de4dfba9181e79bb01330b3a1cff08d21042b66faca527c265ac2f61e",
+  "bytes": 103260160
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -18,6 +18,7 @@
   "/nix/store/058dchpkzmgszfhj9bmdc0q411bm4gyr-cargo-package-ratatui-0.30.2.drv",
   "/nix/store/07n3vcnhgvla8nv52zpkd57cv5gp72nj-cargo-package-petgraph-0.8.3.drv",
   "/nix/store/07x71siblqnv82ay4xz7swfb053wyzr9-cargo-package-portable-atomic-util-0.2.8.drv",
+  "/nix/store/08bq3mx7a30nzsldgjzq57km3z4i4y6z-claude-tmux-warn.drv",
   "/nix/store/09is7s0zbbkr4ld5jdwhvsrp945kw6yz-cargo-package-windows-strings-0.5.1.drv",
   "/nix/store/09lvi5xri5vvc166q6nmgvaxay0sgdbx-cargo-package-serialize-to-javascript-impl-0.1.2.drv",
   "/nix/store/0a35i0m9y0ffgh8xcfppc62ia4jyg7p9-cargo-package-gix-ref-0.58.0.drv",
@@ -150,7 +151,6 @@
   "/nix/store/2i98842p9xnbzyz0vyclb6var8a6rpx9-cargo-package-minimal-lexical-0.2.1.drv",
   "/nix/store/2ij1158q6qld91s0zhsjjj2y8fxc8amf-cargo-package-accesskit_unix-0.24.2.drv",
   "/nix/store/2j3n15r9f1lrs4pmkbblwd7i134p4ifn-cargo-package-rodio-0.20.1.drv",
-  "/nix/store/2j5wmwwlxq5p22k9mb9znimyk03pizjk-home-manager-agent-domains.drv",
   "/nix/store/2k0xi2qb2jzy3445dmwdf47dbn1i5pwb-cargo-package-moxcms-0.8.1.drv",
   "/nix/store/2l44sv2bb00j2c0sb1q35xx7pdki2f7d-compression-codecs-0.4.49.drv",
   "/nix/store/2m017a04bf0f6j04k1wwn4hwb243wbbb-cargo-package-target-lexicon-0.12.16.drv",
@@ -214,7 +214,6 @@
   "/nix/store/3ja833mfrh44pyp23irkzmq9jfxxap2s-cargo-package-gix-transport-0.53.0.drv",
   "/nix/store/3ji411b2k9fdnxf0i0dqbg1ypdrn3akj-cargo-package-coreaudio-rs-0.11.3.drv",
   "/nix/store/3jjd1l6r3s6i5mj5ylygnckbgsrgw1ny-cargo-package-clap_derive-4.6.0.drv",
-  "/nix/store/3jz3maf1kzkz69fmnjc42pj72sqjswxr-claude-tmux-warn.drv",
   "/nix/store/3k48jkmi42wxhdvb28rps81ypnrf380q-cargo-package-windows-sys-0.61.2.drv",
   "/nix/store/3kdh572kxplrz3f5rz93f7l8s2svf36r-cargo-package-windows_i686_gnu-0.52.6.drv",
   "/nix/store/3kjh3fh1wf2g90q27y1bcp1siim20hiz-cargo-package-gix-revwalk-0.26.0.drv",
@@ -752,6 +751,7 @@
   "/nix/store/d05pkx7fkdl22kji92zim6h3ac8hrzvy-cargo-package-unicode-bom-2.0.3.drv",
   "/nix/store/d0y9yr8i2xkx99hd56rmhnf7gb4pbzc2-cargo-package-wasmparser-0.244.0.drv",
   "/nix/store/d19p8mpskzvlchjlvi3s0dbnfwl6r4hp-cltv-config-help.drv",
+  "/nix/store/d1l1ckvm1ia8lgi7z2g7b2gc3skzmn3s-onnxruntime-1.24.4.drv",
   "/nix/store/d271kha3s6dhf4mapxy0wjij7y3s2s6v-cargo-package-windows_aarch64_gnullvm-0.53.1.drv",
   "/nix/store/d2lkljmssmri9ddim72x718l6mrx9jsz-zerocopy-0.8.62.drv",
   "/nix/store/d2vxgwn383zd2c6pmlbdpn8pnr3xqbp7-cargo-package-tracing-0.1.44.drv",
@@ -765,7 +765,6 @@
   "/nix/store/d6ab8p9sxn8iakpn6mh5bpwdmgcjq9mk-cargo-package-synstructure-0.13.2.drv",
   "/nix/store/d6gwxw51i34q919l98284zkq34ci1ca6-resvg-0.45.1.drv",
   "/nix/store/d6mqrr29sg5fylfv5rxqfs0m9q36x01n-serde_yaml-0.9.34+deprecated.drv",
-  "/nix/store/d7kqdsfni1gn23dwcfbgx8yjpvx55wal-etc-skhdrc.drv",
   "/nix/store/d870vlqp9dqj5d0z7lyhg5v7yhyj8any-cargo-package-cfg-expr-0.15.8.drv",
   "/nix/store/d8acy2j5hq9fcvzy0a0vqv6h7z70ffdb-etc-zprofile.drv",
   "/nix/store/d8nf0zkfl6gai8j3jdkyqxinki702y0m-cargo-package-assert_cmd-2.2.0.drv",
@@ -884,7 +883,6 @@
   "/nix/store/gb1p470zwmyvqi14b6f8npgllf279sky-cargo-package-windows_i686_gnu-0.42.2.drv",
   "/nix/store/gblvqykiwc9zvv1jc7z3vqh0c23g0d38-cargo-package-js-sys-0.3.104.drv",
   "/nix/store/gbq9f95w52r99fp8z35j27ydmbp974q6-cargo-package-serde_json-1.0.151.drv",
-  "/nix/store/gcn8475vc3qvgh16d0isgh5mcylr10m1-agent-utils-durable-extensions.drv",
   "/nix/store/gd1qg1jxxqaw2kdfbl1cy81nhjb5lhhv-cargo-package-cursor-icon-1.2.0.drv",
   "/nix/store/gdm8j16pdq2n0gbr0srn4jrshwnzk7pp-cargo-package-vswhom-sys-0.1.3.drv",
   "/nix/store/gdnrz5rwady5wsjhcv8x444cfv8kwx5f-cltv-pi.drv",
@@ -1507,6 +1505,7 @@
   "/nix/store/rk2xffxx7w5pfvrfkkl1q6lgd01d7djm-cargo-package-icu_collections-2.3.0.drv",
   "/nix/store/rk7nch9l78cnylgy700bmbwlamjb1mrs-cargo-package-objc2-core-text-0.3.2.drv",
   "/nix/store/rkbs028g2sp1yfvvnl76lyyfpqw9g9yq-cargo-package-equator-macro-0.4.2.drv",
+  "/nix/store/rkvm521yf8vxchlis2n14jbwr9038v54-home-manager-agent-domains.drv",
   "/nix/store/rmnai4g93h14rciygsml0wxvfcfap4hg-cargo-package-rayon-1.11.0.drv",
   "/nix/store/rnak6vj7qnkyfx2d64416bp2f2qz028n-cargo-vendor-dir.drv",
   "/nix/store/rnqb911gzq9x3vs691mdd4pivxmgpzb0-cltv-desktop-wm.drv",
@@ -1757,6 +1756,7 @@
   "/nix/store/yibn0h072gp3blr520vm0n4fjmyjg3ln-cargo-package-rgb-0.8.53.drv",
   "/nix/store/yidxigqcb2xihapjfnr17bzh7jci1x9l-cargo-package-quinn-udp-0.5.14.drv",
   "/nix/store/yiqh4svly95461ny00mm6xgh3li2gkix-rangemap-1.7.1.drv",
+  "/nix/store/yjcdcpxic4jx773bzwjc91f1da7l0yw4-agent-utils-durable-extensions.drv",
   "/nix/store/yjrf61bagmipvqq987iw8cj6f2vinni1-cargo-package-heapless-0.8.0.drv",
   "/nix/store/yma8qa9cxddwajcw7663299xvn1jzcip-clap_derive-4.6.4.drv",
   "/nix/store/ymwax8mcc0sffdpv6ly9yzzcw7m7x6cj-cargo-package-wasm-bindgen-shared-0.2.117.drv",
@@ -3369,7 +3369,6 @@
   "etc-101-authorized-keys.conf",
   "etc-collective-daemon.conf",
   "etc-config.json",
-  "etc-skhdrc",
   "etc-sudo_local",
   "etc-zprofile",
   "etc-zshrc",
@@ -3484,6 +3483,7 @@
   "objc2-core-bluetooth-0.2.2",
   "oboe-0.6.1",
   "oboe-sys-0.6.1",
+  "onnxruntime-1.24.4",
   "org-mcp-0.0.6",
   "org.collective.linux-vm.socket-vmnet.plist",
   "org.nixos.nix-gc-weekly.plist",
@@ -3662,8 +3662,8 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4431,
-  "publishable": 3557,
+  "notOnPublicCache": 4439,
+  "publishable": 3559,
   "buildTops": 1835
  }
 }
