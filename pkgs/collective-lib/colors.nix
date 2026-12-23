@@ -219,6 +219,20 @@ rec {
 
   isLightScheme = scheme: isLightColor (schemeBackground scheme);
 
+  # What a dark Nord stands on, by name: its own Polar Night, or the darker
+  # Midnight of the wallpapers. Only the background differs.
+  grounds = {
+    midnight = "#1A1D23";
+    nord = "#2E3440";
+  };
+
+  # A dark Nord scheme on the named ground. Light Nord, e-ink and every other
+  # scheme have a background of their own and keep it.
+  onGround = ground: scheme:
+    if scheme.ordering == "nord" && !(isLightScheme scheme)
+      then scheme // { background = grounds.${ground}; }
+      else scheme;
+
   # Linear blend of two "#RRGGBB" colours: t = 0 gives a, t = 1 gives b.
   # Used to derive layered UI surfaces (canvas -> surface -> elevated) from
   # any scheme's background and greys.
@@ -302,9 +316,7 @@ rec {
 
     # Matches the flat 3840x2160 wallpaper/blank/4k-nord0-midnight.png.
     # Keep Nord's ANSI colors intact; only darken the terminal background.
-    nord-midnight = schemes.nord // {
-      background = "#1A1D23";
-    };
+    nord-midnight = onGround "midnight" schemes.nord;
 
     # Just reverses colors 0-6
     nord-light = rec {
@@ -472,6 +484,17 @@ rec {
       nordLight = expect.eq (isLightScheme schemes.nord-light) true;
       einkLight = expect.eq (isLightScheme schemes.eink-light) true;
       einkDark = expect.eq (isLightScheme schemes.imitate-eink-dark) false;
+    };
+
+    onGround = {
+      midnight = expect.eq (onGround "midnight" schemes.nord) schemes.nord-midnight;
+      nord = expect.eq (onGround "nord" schemes.nord-midnight) schemes.nord;
+      othersKeepTheirs =
+        expect.eq
+          (map (scheme: (onGround "midnight" scheme).background)
+            (with schemes; [ nord-light nord-eink eink-light imitate-eink-dark ]))
+          (map (scheme: scheme.background)
+            (with schemes; [ nord-light nord-eink eink-light imitate-eink-dark ]));
     };
 
     toNordPalette = {
