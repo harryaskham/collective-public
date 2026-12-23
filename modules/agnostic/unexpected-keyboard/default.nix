@@ -301,6 +301,8 @@ let
               "flotilla_shortcuts"
               # Lifetail input on/off (Omni 1.33.43+): what Lifetail hears is typed into the field.
               "lifetail_toggle"
+              # Subtext input on/off (Omni 1.33.92+): what Subtext hears, or reads from the lips, is typed into the field.
+              "subtext_toggle"
               # Send mode on/off (Omni 1.33.51+): what is typed goes to an Omni relay's device, not into the phone.
               "omni_send_toggle"
             ] // selfAttrs (genList (i: "flotilla_${toString (i + 1)}") 12);
@@ -1427,6 +1429,12 @@ rec {
           in expect.eq [l.nw.k l.nw.legend l.ne.k] ["lifetail_toggle" "" "\""]
         ) compact;
         upstreamLifetail = expect.eq upstream.lib.codes._.lifetail_toggle "removed";
+        # Subtext input's toggle is north-west on K; K keeps its quote, and hide keyboard south.
+        subtextToggle = mapAttrs (_: layout:
+          let k = head (filter (k: k.c != null && k.c.k == "k") (concatMap (row: row.keys) layout.keyboard.rows));
+          in expect.eq [k.nw.k k.nw.legend k.ne.k k.s.legend] ["subtext_toggle" "󰨖" "'" "󰌐"]
+        ) compact;
+        upstreamSubtext = expect.eq upstream.lib.codes._.subtext_toggle "removed";
         # Omni's send mode toggle is south-east on L, which keeps Alt south-west. In the 29-key layouts L's two
         # lower corners are ":" and ";", and the toggle sits south between them.
         sendToggle = mapAttrs (name: layout:

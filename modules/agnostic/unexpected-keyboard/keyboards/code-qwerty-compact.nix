@@ -345,7 +345,7 @@ in {
               c.j
         sw."{"       se."}"
       _
-                    ne."'"
+        "󰨖" nw.subtext_toggle  ne."'"  # nf-md-subtitles (U+F0A16): Subtext input on/off.
                 c.k
               "󰌐" macros.s.hide_keyboard
         sw."["       se."]"
