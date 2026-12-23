@@ -428,21 +428,14 @@ these first:
    must match the private key that will be supplied to bootstrap. If reusing
    another machine's key (for example `ms-mac`), copy that machine's public SSH
    and precomputed age values; if reusing the shared devbox key, copy `ms-dev`.
-4. Add `keys/nix/attic/caches/ms-dev-N/server_env` in
-   `standalone/secrets/secrets.yaml`. Because the devbox profile enables
-   `atticd`, `server_env` is a hard evaluation/build dependency. Once the node
-   is switched and reachable, follow
-   [`docs/runbooks/attic-cache-onboarding.md`](../../docs/runbooks/attic-cache-onboarding.md)
-   to create its uniquely suffixed cache, store the generated `push` and
-   `public` values, and update every cache consumer.
-5. Ensure the reused/new age recipient can decrypt `secrets.yaml`. Reusing an
+4. Ensure the reused/new age recipient can decrypt `secrets.yaml`. Reusing an
    already-enrolled key such as `ms-mac` needs no new recipient; a genuinely new
    key requires re-keying the sops file.
-6. Ensure the shared `keys/tailscale/joining/devbox-pool` Tailscale auth key is
+5. Ensure the shared `keys/tailscale/joining/devbox-pool` Tailscale auth key is
    present in sops.
 
 Commit and push these changes before running bootstrap. Missing `flake.nix`,
-SSH/age, or per-host Attic entries cannot be repaired by the Windows installer.
+or SSH/age entries cannot be repaired by the Windows installer.
 
 ## One-liner (run in an elevated PowerShell on the Windows host)
 
@@ -485,7 +478,7 @@ the older `ΓÇÿ/.sshΓÇÖ` error, the special characters were only PowerShell
 decoding GNU's UTF-8 quotes with an OEM code page; the real path was `/.ssh`.
 
 By default, accepted flake `nixConfig` is authoritative for substituters and
-trusted keys (including a pre-tailnet Funnel/Attic cache). Only add
+trusted keys. Only add
 `-UseDefaultSubs` to opt into the script's fallback public cache list.
 
 ## Non-interactive

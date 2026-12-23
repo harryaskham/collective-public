@@ -194,7 +194,7 @@ echo "[devbox] Updating the existing checkout before switching..."
 git pull --ff-only
 
 # Emergency fallback cache set. Normally `--accept-flake-config` makes the
-# flake's nixConfig authoritative (including a pre-tailnet Funnel/Attic URL), so
+# flake's nixConfig authoritative, so
 # we do NOT add CLI cache options. Set USE_DEFAULT_SUBS=1 or pass
 # --use-default-subs only when the configured caches are unavailable.
 SUBS="https://cache.nixos-cuda.org https://ghc.cachix.org https://nix-community.cachix.org https://nixpkgs.cachix.org https://cache.nixos.org"
@@ -210,10 +210,9 @@ SECRETS_FILE="$COLLECTIVE/standalone/secrets/secrets.yaml"
 
 # Fail early with a focused registration error instead of discovering a missing
 # host entry after a long system build. These are the only host-indexed inputs
-# required by the devbox profile: machine/flake registration, SSH+age mappings,
-# and atticd's per-host server_env secret. Decrypting the latter also proves the
-# supplied bootstrap key is an enrolled sops recipient. The Tailscale auth key
-# is shared but checked here because first activation depends on it.
+# required by the devbox profile: machine/flake registration and SSH+age mappings.
+# Decrypting the shared Tailscale auth key, which first activation depends on,
+# also proves the supplied bootstrap key is an enrolled sops recipient.
 preflight_devbox_registration() {
   local machine="$COLLECTIVE/machines/$DEVBOX_HOST/nixos/configuration.nix"
   local ssh_map="$COLLECTIVE/pkgs/collective-lib/ssh.nix"
@@ -250,7 +249,6 @@ preflight_devbox_registration() {
   }
   age="$(ssh-to-age -private-key -i "$KEY")"
   for secret in \
-    "[\"keys\"][\"nix\"][\"attic\"][\"caches\"][\"$DEVBOX_HOST\"][\"server_env\"]" \
     '["keys"]["tailscale"]["joining"]["devbox-pool"]' \
     '["keys"]["github"]["personal"]'; do
     if ! SOPS_AGE_KEY="$age" sops decrypt --extract "$secret" "$SECRETS_FILE" >/dev/null 2>&1; then
@@ -258,7 +256,7 @@ preflight_devbox_registration() {
       return 1
     fi
   done
-  echo "[devbox] Registration preflight passed for $DEVBOX_HOST (flake, SSH/age, Attic, Tailscale, sops recipient)."
+  echo "[devbox] Registration preflight passed for $DEVBOX_HOST (flake, SSH/age, Tailscale, sops recipient)."
 }
 preflight_devbox_registration
 
@@ -299,8 +297,7 @@ else
   exit 1
 fi
 
-# Before the first switch installs /etc/nix/nix.conf (and before Tailscale can
-# reach Attic peers), FlakeHub Cache already holds our prebuilt x86_64 packages
+# Before the first switch installs /etc/nix/nix.conf, FlakeHub Cache already holds our prebuilt x86_64 packages
 # and devbox closure. Configure read-only FlakeHub Cache auth via NIX_CONFIG so
 # the first switch substitutes binaries instead of compiling from source.
 FLAKEHUB_NETRC="${FLAKEHUB_NETRC:-/var/lib/collective-bootstrap/flakehub-netrc}"
