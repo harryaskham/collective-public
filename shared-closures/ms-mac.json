@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-24T12:42:54Z",
+ "generatedAt": "2026-12-24T22:11:23Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-38407197117788d6.tar",
-  "sha256": "38407197117788d6cfffd4f5c932260a63557e506abb815e318593cac2d2b648",
-  "bytes": 103301120
+  "asset": "shared-closure-ms-mac-a792bfa5c68582e1.tar",
+  "sha256": "a792bfa5c68582e180b3fdae842281d5ddc76a1dfe6f22e36ededee1a302a617",
+  "bytes": 103557120
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -188,7 +188,6 @@
   "/nix/store/32n9c87vzn0cw442f78ranl7vs1y1cxg-cargo-package-mime_guess-2.0.5.drv",
   "/nix/store/32r4yf8ghazd67wa2i4m21as1rmzs1hf-cargo-package-sha1_smol-1.0.1.drv",
   "/nix/store/32y1nv7hg3z5iqfc3mngysikjpjsf0xh-cltv-nix-status.drv",
-  "/nix/store/33jq2rfafsfrbm6l0d9wpnw26cbx5ji0-agent-utils-durable-extensions.drv",
   "/nix/store/34ajmk30ncykwnrbshbh4hrqkvdsikdp-cltv-desktop-server.drv",
   "/nix/store/34an0w371dv4ad8kdvlclriw46jwrkz8-cltv-run.drv",
   "/nix/store/34fka5h2h8a58ywh3idmwsqzwdfvismn-cargo-package-core-foundation-sys-0.8.7.drv",
@@ -360,6 +359,8 @@
   "/nix/store/69wazd5rawxcpp5dqhz4jrsqbjxb100m-vimplugin-nord-vim-0.19.0-unstable-2023-05-03.drv",
   "/nix/store/69xiabcpwnz2s7ggf17ahs4nrf0l77yj-claude-code-tools-1.11.0.drv",
   "/nix/store/6a37baj6q3q9jc0ihjiira8cad7wa0ah-coremidi-0.9.1.drv",
+  "/nix/store/6ajxsypws0iyv0jjnamfdkj34vf4k3m5-python3.14-jupyter-kernel-client-0.9.0.drv",
+  "/nix/store/6aqrxnnfdbwz42a839l9lr2imjsirmbj-cargo-vendor-dir.drv",
   "/nix/store/6b861mg0jxk6cdwm8nl5kf5mjnb80msi-form_urlencoded-1.2.3.drv",
   "/nix/store/6bzbnhggign2xdzgviqf4ajzdh2wdsf9-cargo-package-glob-0.3.3.drv",
   "/nix/store/6c9m49sqs2x1gcj931js3jafnjmdd411-cargo-package-wasip2-1.0.2+wasi-0.2.9.drv",
@@ -510,6 +511,7 @@
   "/nix/store/8mfj29z54725gdsc0v3a3arzly08c41w-cargo-package-tauri-winrt-notification-0.8.1.drv",
   "/nix/store/8msv8v91l80xyk2dgfdz6nj6da1djrkx-cargo-package-objc2-symbols-0.2.2.drv",
   "/nix/store/8nxhas7775nvm26lj29ck19l4qg5rihv-postscript-0.14.1.drv",
+  "/nix/store/8p7aa773np166l4n71zrl98slknqk8xw-agent-utils-durable-extensions.drv",
   "/nix/store/8q3vl9lwrjghg3jdh8qv00kngqpb4bhd-cltv-desktop-wm-help.drv",
   "/nix/store/8r78h4ryj0h28pkkr17pi7kv3wgiv7wm-cargo-package-gix-url-0.35.3.drv",
   "/nix/store/8r9wilarxgvbns82vl9rwdm9m0w659m1-cargo-package-wasm-bindgen-macro-support-0.2.118.drv",
@@ -696,6 +698,7 @@
   "/nix/store/bs54zvpcvg8y5vhjx1x03ljwi0476w75-cc-1.2.67.drv",
   "/nix/store/bslj37ss081bx6pb580fl2c1fp1npay5-cargo-package-wgpu-hal-30.0.0.drv",
   "/nix/store/bsqn6kdf0qai09pq4dcs1sbqidxvmvgi-cargo-package-deranged-0.5.8.drv",
+  "/nix/store/bv3070i5adbfyjmjqzxf4sgjnkhm1dzn-google_colab_cli-0.8.1.tar.gz.drv",
   "/nix/store/bvxm958045fkg5j0qzfdl3kn13xvl252-cargo-package-piper-0.2.5.drv",
   "/nix/store/bwjyxl4273vrrbl8fg93v2sym0sns3q8-cargo-package-dispatch-0.2.0.drv",
   "/nix/store/bx3zzgf61vijbzvfy1y09n5cj72gvj3w-pdf-extract-0.12.0.drv",
@@ -1734,7 +1737,6 @@
   "/nix/store/y0sf10qd59i3d5gyybfjm7nqmlh4qy2k-cargo-package-wgpu-types-30.0.0.drv",
   "/nix/store/y19cx27hq0x5sz7mqyxpgrd94bnbmr8z-usvg-0.45.1.drv",
   "/nix/store/y1gh4cwfhsisrxziqxq62iqzirap47zc-cargo-package-futures-executor-0.3.32.drv",
-  "/nix/store/y25dkxwyvkrbka9ghsc2zyx4n7hzf15s-cargo-vendor-dir.drv",
   "/nix/store/y2aayhq3yxx57480mikiqnz833117gr6-async-compression-0.4.54.drv",
   "/nix/store/y2g4b918qlvq2msvd8ka2rj0i47a3r40-stream-work-mac.drv",
   "/nix/store/y3zbcfmqpnzwd2irb41wbxy7bczma7aq-cargo-package-castaway-0.2.4.drv",
@@ -3405,6 +3407,7 @@
   "git-tmux-vscode",
   "git-wtpath",
   "google-chrome-stable",
+  "google_colab_cli-0.8.1.tar.gz",
   "gpd-force-fan",
   "gptel",
   "group-0.13.0",
@@ -3514,6 +3517,7 @@
   "ps-sudo",
   "python3-3.14.8-env",
   "python3.14-fabric-3.2.3",
+  "python3.14-jupyter-kernel-client-0.9.0",
   "python3.14-mcp-types-2.2.0",
   "python3.14-poetry-2.5.1",
   "quinn-0.11.11",
@@ -3680,8 +3684,8 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4404,
-  "publishable": 3551,
-  "buildTops": 1844
+  "notOnPublicCache": 4415,
+  "publishable": 3556,
+  "buildTops": 1846
  }
 }
