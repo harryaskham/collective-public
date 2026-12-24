@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-23T22:07:32Z",
+ "generatedAt": "2026-12-24T12:42:54Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-fe16ffba573619d8.tar",
-  "sha256": "fe16ffba573619d854cddfd35a7e8da719a5009d2d0750d53be891eacd23a2aa",
+  "asset": "shared-closure-ms-mac-38407197117788d6.tar",
+  "sha256": "38407197117788d6cfffd4f5c932260a63557e506abb815e318593cac2d2b648",
   "bytes": 103301120
  },
  "tops": [
@@ -813,7 +813,6 @@
   "/nix/store/dyii22dli1zmkjaz2h6dxns2qn0zqvr5-cargo-package-kasuari-0.4.12.drv",
   "/nix/store/f08af5bls21p4jjdbshi3ic8xsvilajz-cargo-package-winreg-0.55.0.drv",
   "/nix/store/f08n269hvyh6w0bzyfmna307kkfdg39s-cargo-package-compression-core-0.4.31.drv",
-  "/nix/store/f12arj8z60xamb386cm214y7whr6295y-claude-tmux-warn.drv",
   "/nix/store/f1kwlrdijq6nkc3xgihwmjd1zxd2csqa-ca-certificates.crt.drv",
   "/nix/store/f1xm9rqz7vd7i1xl2h4wnrk865jg846i-cargo-package-serde_repr-0.1.21.drv",
   "/nix/store/f1zx35k7j5dygj193nw59hys0wm7ljyb-cargo-package-core-graphics-types-0.1.3.drv",
@@ -1450,6 +1449,7 @@
   "/nix/store/q997w2xcwfv1smimf5bxc2gkwm10f8yz-cargo-package-hermit-abi-0.5.2.drv",
   "/nix/store/qa00fmf4138rnwbmrzs0jw6fyarmca7l-python3.14-fabric-3.2.3.drv",
   "/nix/store/qchw1yjlgrswxdpbhd01l1cazlk8lxp8-cargo-package-windows-result-0.4.1.drv",
+  "/nix/store/qf2y84h2b9f548gk7kls0bygpvyqc2jw-claude-tmux-warn.drv",
   "/nix/store/qfm49n2djwm7j2b7cmwzl1xjgcf3nqca-darwin-version.json.drv",
   "/nix/store/qfpa0xfwhw2lwximalbk1vngb4g654xr-cargo-package-gix-protocol-0.56.0.drv",
   "/nix/store/qi7azlb9a3sgpyy8k0skyhn1xmi87l1x-cargo-package-rand-0.10.2.drv",

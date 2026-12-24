@@ -317,7 +317,8 @@ in {
         type = lib.types.attrsOf lib.types.str;
         default = {};
         description = ''
-          Files to copy to the shared directory.
+          Files and folders to copy to the shared directory at each switch,
+          over what is there. Files of a person's own beside them are kept.
           Keyed by relative path in shared directory.
           Values are absolute paths accessible in build.activationAfter scripts.
         '';
@@ -332,11 +333,8 @@ in {
         lib.concatMapAttrs
         (dst: src: {
           "copy-to-shared-dir__${dst}" = ''
-            SRC=${toShellValue src}
-            DEST="${toShellValue cfg.sharedDir.path}/${dst}"
-            echo "Copying $SRC to $DEST"
-            mkdir -p "$(dirname "$DEST")"
-            cp -Lr "$SRC" "$DEST"
+            source ${./shared-dir-copy.sh}
+            copy_to_shared_dir ${toShellValue src} ${toShellValue "${cfg.sharedDir.path}/${dst}"}
           '';
         })
         cfg.sharedDir.copy;
