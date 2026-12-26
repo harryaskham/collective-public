@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-24T22:11:23Z",
+ "generatedAt": "2026-12-26T11:54:16Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-a792bfa5c68582e1.tar",
-  "sha256": "a792bfa5c68582e180b3fdae842281d5ddc76a1dfe6f22e36ededee1a302a617",
+  "asset": "shared-closure-ms-mac-1d38ae93c78ff606.tar",
+  "sha256": "1d38ae93c78ff6062c1f4685be51248f4d4f8b7230e332d72c52f7899f17e39a",
   "bytes": 103557120
  },
  "tops": [
@@ -215,6 +215,7 @@
   "/nix/store/3in1za2gb2wka90vk22grjch9bkbdc5m-cargo-package-regex-syntax-0.8.11.drv",
   "/nix/store/3iv9k97vfv8i7lrbk8bm9jpymfnlx1g8-gpd-force-fan.drv",
   "/nix/store/3ja833mfrh44pyp23irkzmq9jfxxap2s-cargo-package-gix-transport-0.53.0.drv",
+  "/nix/store/3jd517s02w222vw692hr8q8blvlwk4vq-pi-src-with-lock.drv",
   "/nix/store/3ji411b2k9fdnxf0i0dqbg1ypdrn3akj-cargo-package-coreaudio-rs-0.11.3.drv",
   "/nix/store/3jjd1l6r3s6i5mj5ylygnckbgsrgw1ny-cargo-package-clap_derive-4.6.0.drv",
   "/nix/store/3k48jkmi42wxhdvb28rps81ypnrf380q-cargo-package-windows-sys-0.61.2.drv",
@@ -360,7 +361,6 @@
   "/nix/store/69xiabcpwnz2s7ggf17ahs4nrf0l77yj-claude-code-tools-1.11.0.drv",
   "/nix/store/6a37baj6q3q9jc0ihjiira8cad7wa0ah-coremidi-0.9.1.drv",
   "/nix/store/6ajxsypws0iyv0jjnamfdkj34vf4k3m5-python3.14-jupyter-kernel-client-0.9.0.drv",
-  "/nix/store/6aqrxnnfdbwz42a839l9lr2imjsirmbj-cargo-vendor-dir.drv",
   "/nix/store/6b861mg0jxk6cdwm8nl5kf5mjnb80msi-form_urlencoded-1.2.3.drv",
   "/nix/store/6bzbnhggign2xdzgviqf4ajzdh2wdsf9-cargo-package-glob-0.3.3.drv",
   "/nix/store/6c9m49sqs2x1gcj931js3jafnjmdd411-cargo-package-wasip2-1.0.2+wasi-0.2.9.drv",
@@ -1106,7 +1106,6 @@
   "/nix/store/jzq98aa0857c38vr06krkpyr52id2dff-cargo-package-windows-0.54.0.drv",
   "/nix/store/jzx97yiznnmj2sjzvl1p4xdnmjkshbs4-cargo-package-serde-untagged-0.1.9.drv",
   "/nix/store/k04vads2syp9a19p0gyp4ii975x358pm-git-tmux.drv",
-  "/nix/store/k0b2wxl0clp9yc0igm3zbjcp937b7ds8-pi-src-with-lock.drv",
   "/nix/store/k0lrx2xmdckv51scd5s3h06aj63k1y3j-cargo-package-fallible-streaming-iterator-0.1.9.drv",
   "/nix/store/k0vhh6dg4byby2rcx96sq12sxii7j6zr-cargo-package-windows_i686_gnullvm-0.53.1.drv",
   "/nix/store/k1njla5s254hzvjy23h0djbq93q4ggvl-cargo-package-renderdoc-sys-1.1.0.drv",
@@ -1786,6 +1785,7 @@
   "/nix/store/ysvi33g2i37k49m238hq67j8vqsn0hh5-cargo-package-dom_query-0.27.0.drv",
   "/nix/store/yvqi41602pcgcddy54rjgqxacx4jvwvb-ecb-0.1.2.drv",
   "/nix/store/yvrwpq5yzw1z1l7p8l5h6fsqr1h4ix56-cargo-package-toml_edit-0.25.19+spec-1.1.0.drv",
+  "/nix/store/yx9m21f1k5qf0zrvwvssjf8fx10qiz6n-cargo-vendor-dir.drv",
   "/nix/store/yypfjzlcm1l167vkapf27gzng4dmy726-cargo-package-schemars-0.9.0.drv",
   "/nix/store/yyxfxn6sl5casfgdghy6br3nmvndxdzs-cargo-package-system-deps-6.2.2.drv",
   "/nix/store/yz0ijxby8iqqhkflsbjla2axfnvpvy40-cargo-package-anstream-1.0.0.drv",
@@ -3684,7 +3684,7 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4415,
+  "notOnPublicCache": 4419,
   "publishable": 3556,
   "buildTops": 1846
  }
