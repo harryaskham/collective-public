@@ -25,6 +25,9 @@
 - **K ↖ → 󰨖** turns Subtext input on and off (`subtext_toggle`, Omni 1.33.92+, and the Subtext app 0.1.1+). While it is
   on, what Subtext hears, or reads from the lips, is typed into the field and corrected as it changes; the glyph is lit.
   An older Omni has no such key and types the key's name instead.
+- **J ↖ → ** has Telepath listen, and stop listening (`telepath_toggle`, Omni 1.33.100+, and the Telepath app): the
+  press on its eye. What you say is for the phone to do, and is not typed. The glyph is lit while its microphone is
+  open (Telepath 0.1.13+). An older Omni has no such key and types the key's name instead.
 - **L ↘ → ** turns Omni's send mode on and off (`omni_send_toggle`, Omni 1.33.51+). While it is on, what is
   typed goes to an Omni relay (`omni serve`) for the device set in Omni → Settings → Relay, and nothing is typed
   into the phone; the glyph is lit. An older Omni has no such key and types the key's name instead. In the

@@ -342,6 +342,7 @@ in {
         sw."+"
       _
 
+        "" nw.telepath_toggle  # nf-fa-eye (U+F06E): Telepath listens / stops.
               c.j
         sw."{"       se."}"
       _

@@ -303,6 +303,8 @@ let
               "lifetail_toggle"
               # Subtext input on/off (Omni 1.33.92+): what Subtext hears, or reads from the lips, is typed into the field.
               "subtext_toggle"
+              # Telepath's microphone open/closed (Omni 1.33.100+): what is said is for the phone to do.
+              "telepath_toggle"
               # Send mode on/off (Omni 1.33.51+): what is typed goes to an Omni relay's device, not into the phone.
               "omni_send_toggle"
             ] // selfAttrs (genList (i: "flotilla_${toString (i + 1)}") 12);
@@ -1435,6 +1437,12 @@ rec {
           in expect.eq [k.nw.k k.nw.legend k.ne.k k.s.legend] ["subtext_toggle" "󰨖" "'" "󰌐"]
         ) compact;
         upstreamSubtext = expect.eq upstream.lib.codes._.subtext_toggle "removed";
+        # Telepath's is north-west on J, beside those two; J keeps its braces.
+        telepathToggle = mapAttrs (_: layout:
+          let j = head (filter (k: k.c != null && k.c.k == "j") (concatMap (row: row.keys) layout.keyboard.rows));
+          in expect.eq [j.nw.k j.nw.legend] ["telepath_toggle" ""]
+        ) compact;
+        upstreamTelepath = expect.eq upstream.lib.codes._.telepath_toggle "removed";
         # Omni's send mode toggle is south-east on L, which keeps Alt south-west. In the 29-key layouts L's two
         # lower corners are ":" and ";", and the toggle sits south between them.
         sendToggle = mapAttrs (name: layout:
