@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-28T14:37:43Z",
+ "generatedAt": "2026-12-29T01:17:19Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-033c0e4dfded4754.tar",
-  "sha256": "033c0e4dfded47549d9fda9f5fd4debae6197f298823982b11819a35bcf7c32b",
-  "bytes": 104161280
+  "asset": "shared-closure-ms-mac-ddb13dc65c3b261c.tar",
+  "sha256": "ddb13dc65c3b261c780483a4408d44fd31cc3972501c2c43fcc419e2ca18768a",
+  "bytes": 104171520
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -186,6 +186,7 @@
   "/nix/store/2zls2jm341mk67g7kpxxb6frg4q3cm5w-cltv-desktop-server-name.drv",
   "/nix/store/300l9370d183affkxyr3c3cvd7sapbir-cargo-package-gtk-sys-0.18.2.drv",
   "/nix/store/3068jhcprp49bq2gpjqlfm9b8mhf2rg7-cargo-package-num_enum-0.7.6.drv",
+  "/nix/store/30s793wl74jn18g0jk0c7svjlizvjv8l-agent-utils-durable-extensions.drv",
   "/nix/store/311lavsnyw1m41kz8whdlkd16fcmgyml-cargo-package-wl-clipboard-rs-0.9.5.drv",
   "/nix/store/31fd8jby1ap7f6z52pfb63d0nfv4fk91-cargo-package-yazi-0.2.2.drv",
   "/nix/store/31l60iwq4s3wq11hv2jl34s36xlg512k-cargo-package-mac-notification-sys-0.6.15.drv",
@@ -234,7 +235,6 @@
   "/nix/store/3nh7whz3592yas7gyannc7kpdjx2srxg-web-sys-0.3.97.drv",
   "/nix/store/3nqdv4mmnrm7iwkh6l72dnqy7ga9642y-cargo-package-uniffi-0.32.0.drv",
   "/nix/store/3rfync7h12271yxp9mz79m6jbv048hi0-cargo-package-tokio-macros-2.7.0.drv",
-  "/nix/store/3rjlb4vk5chrrgwx2nhqm85bblw5qb51-agent-utils-durable-extensions.drv",
   "/nix/store/3rqnw0jwwl72z48x3xv2svdlawdi4fsv-type1-encoding-parser-0.1.1.drv",
   "/nix/store/3s71vpc61r93na6fq5ii6bs4r3wkd61n-cargo-package-base64-0.22.1.drv",
   "/nix/store/3sa8rv2d6908b2sybanjdrnw0l19vw2y-cargo-package-async-fs-2.2.0.drv",
@@ -3788,8 +3788,8 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4478,
-  "publishable": 3613,
+  "notOnPublicCache": 4477,
+  "publishable": 3610,
   "buildTops": 1898
  }
 }
