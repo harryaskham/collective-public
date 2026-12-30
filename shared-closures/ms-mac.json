@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-29T22:54:54Z",
+ "generatedAt": "2026-12-30T13:06:29Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-47c376eb63cba9e6.tar",
-  "sha256": "47c376eb63cba9e6b3d3e03805a6346aca78af21dd2dc437632805f158043854",
+  "asset": "shared-closure-ms-mac-372bfcd432160988.tar",
+  "sha256": "372bfcd432160988d048f6cd28f6d61351ce45de975b8ffadf2e5cbb82491845",
   "bytes": 104161280
  },
  "tops": [
@@ -672,6 +672,7 @@
   "/nix/store/b520x4lli4x4d01456hxaz1qf79hr6ni-cargo-package-hyper-1.9.0.drv",
   "/nix/store/b63dkcdzgnjjglk2r5bf5i8pr8iy6q9l-cargo-package-filetime-0.2.27.drv",
   "/nix/store/b6y2xvsgsddx576klm9ckggngnsp713v-cargo-package-x11rb-0.13.2.drv",
+  "/nix/store/b7l8zw4m6idb5c3ld0g3zgzb4p17q1ib-cargo-vendor-dir.drv",
   "/nix/store/b89ik7wx4fsicnz86m89c1bjaxvw6kix-cargo-package-inotify-0.11.5.drv",
   "/nix/store/b8p7ljry8jy66pw6xzd4k45vq0s49sfn-cargo-package-ab_glyph-0.2.33.drv",
   "/nix/store/b94wsvyclac16fz8bfn46xjmdmic829r-cargo-package-security-framework-sys-2.17.0.drv",
@@ -1141,7 +1142,6 @@
   "/nix/store/k0vhh6dg4byby2rcx96sq12sxii7j6zr-cargo-package-windows_i686_gnullvm-0.53.1.drv",
   "/nix/store/k1njla5s254hzvjy23h0djbq93q4ggvl-cargo-package-renderdoc-sys-1.1.0.drv",
   "/nix/store/k2xxhakl6l260ax753ayd5a0j18g04k8-cargo-package-thiserror-impl-2.0.18.drv",
-  "/nix/store/k311lfb4w1lf9951822mcv00va914i6c-cargo-vendor-dir.drv",
   "/nix/store/k3k1jwcdmqzyv7hcq4y7wl32pz6gf2fc-cargo-package-webpki-roots-1.0.9.drv",
   "/nix/store/k3pyfih0wbq9a4gnsz66jq35w0af5v8f-cargo-package-signal-hook-0.3.18.drv",
   "/nix/store/k3r54igbay82mr0wjypa0gsivyj9qhg4-cargo-package-allocator-api2-0.2.21.drv",
@@ -3798,7 +3798,7 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4467,
+  "notOnPublicCache": 4468,
   "publishable": 3596,
   "buildTops": 1903
  }
