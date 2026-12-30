@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-30T13:06:29Z",
+ "generatedAt": "2026-12-30T23:02:55Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-372bfcd432160988.tar",
-  "sha256": "372bfcd432160988d048f6cd28f6d61351ce45de975b8ffadf2e5cbb82491845",
-  "bytes": 104161280
+  "asset": "shared-closure-ms-mac-e157094e1bb25c5a.tar",
+  "sha256": "e157094e1bb25c5a46c7f2410217bc119cd075dc301d08a45f0d9bd437f9c329",
+  "bytes": 104171520
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -672,7 +672,6 @@
   "/nix/store/b520x4lli4x4d01456hxaz1qf79hr6ni-cargo-package-hyper-1.9.0.drv",
   "/nix/store/b63dkcdzgnjjglk2r5bf5i8pr8iy6q9l-cargo-package-filetime-0.2.27.drv",
   "/nix/store/b6y2xvsgsddx576klm9ckggngnsp713v-cargo-package-x11rb-0.13.2.drv",
-  "/nix/store/b7l8zw4m6idb5c3ld0g3zgzb4p17q1ib-cargo-vendor-dir.drv",
   "/nix/store/b89ik7wx4fsicnz86m89c1bjaxvw6kix-cargo-package-inotify-0.11.5.drv",
   "/nix/store/b8p7ljry8jy66pw6xzd4k45vq0s49sfn-cargo-package-ab_glyph-0.2.33.drv",
   "/nix/store/b94wsvyclac16fz8bfn46xjmdmic829r-cargo-package-security-framework-sys-2.17.0.drv",
@@ -708,7 +707,6 @@
   "/nix/store/bpfywmj7jy9qjbfkl4d7sq1j0ggp8xzb-cargo-package-alsa-sys-0.3.1.drv",
   "/nix/store/bpjclm73ra8rmj6zbysv43f1r9l9lwvv-cargo-package-wasm-bindgen-futures-0.4.71.drv",
   "/nix/store/bplx2gmvsmrgvqbxk374w7iw4sj3k3ra-cargo-package-serde_with_macros-3.22.0.drv",
-  "/nix/store/bpv4sil4995apq3di2fashhq982spvjs-agent-utils-durable-extensions.drv",
   "/nix/store/bq0v5nr6kjvr21irgb40siahz1vydqps-wasm-bindgen-futures-0.4.76.drv",
   "/nix/store/bqg390chgd6q0lvswyf284plzj5dlgil-cargo-package-async-io-2.6.0.drv",
   "/nix/store/bqi84yl6dlradn2xqyw02jkzp96kq8bq-git-identity.drv",
@@ -998,6 +996,7 @@
   "/nix/store/hflmllbiajjl8cjzjm85630mph5ykwri-cargo-package-serde_spanned-1.1.1.drv",
   "/nix/store/hfx328ks9gd4qxvv3j1rk2q0sn6l8a6b-cargo-package-webview2-com-sys-0.38.2.drv",
   "/nix/store/hfx6983gqm9hjz72k78n4c47ray9qk4b-cargo-package-icu_normalizer_data-2.2.0.drv",
+  "/nix/store/hgbkgy33gpysp3bzyx5aaal3gg905lwz-agent-utils-durable-extensions.drv",
   "/nix/store/hi3m848icrji0vdlh5sykiy72q0ia89b-cargo-package-cc-1.2.60.drv",
   "/nix/store/hi6mmfx3m01yp5p4wnzpr2596prn7i2r-cargo-package-json-patch-3.0.1.drv",
   "/nix/store/hifvjc80a88sxvhkjxm7ilm81k7k1nqk-python3-3.14.8-env.drv",
@@ -1360,6 +1359,7 @@
   "/nix/store/n4d33n8sxlpmiknb1xgmash4iajp5irb-cargo-package-hex-0.4.3.drv",
   "/nix/store/n56cd7qdd59rdxbc0dzxvfcwsh785f9d-cargo-package-rustls-pemfile-2.2.0.drv",
   "/nix/store/n5jcb5kyjfzssq5zyv8y27hdjbsbh47h-cargo-package-winapi-i686-pc-windows-gnu-0.4.0.drv",
+  "/nix/store/n6dnhq8wqsq870f4yyrjbj96rm7blw0s-op-login.drv",
   "/nix/store/n6mh5js7c3dq25y8m993yf83zqb2ilq9-libredox-0.1.16.drv",
   "/nix/store/n70xwglbr6bb33n3y4wzzngd360x447p-serde-xml-rs-0.8.2.drv",
   "/nix/store/n865s1wrssscxkc3gib76k83cgk08rs9-cargo-package-futures-core-0.3.32.drv",
@@ -1876,6 +1876,7 @@
   "/nix/store/zhwvi1id4x9nlq37gvk044dyr10rcgr1-cargo-package-schemars-1.2.1.drv",
   "/nix/store/zhxi919sn7fyw600jwcl8ddji6wwj9bz-codex-checkout.drv",
   "/nix/store/zij3lmv1z19sbkaw3ljaf146cp1yd5jd-cargo-package-windows_aarch64_msvc-0.42.2.drv",
+  "/nix/store/zikr7lq34vfz7jyrdb1vxw1y7l5kn6vf-cargo-vendor-dir.drv",
   "/nix/store/zj5rd5ym9mm6qf8n8fh3r3v9af5rawmd-cargo-package-wayland-scanner-0.31.11.drv",
   "/nix/store/zjdsgqv9ys7i1qng8wcwmjcis1mcb0qm-cargo-package-windows-link-0.1.3.drv",
   "/nix/store/zk1vz3yxqvywwghc0qppwmn6z5azkc9p-cargo-package-if-addrs-0.13.4.drv",
@@ -3586,6 +3587,7 @@
   "oboe-0.6.1",
   "oboe-sys-0.6.1",
   "onnxruntime-1.32.0",
+  "op-login",
   "org-mcp-0.0.6",
   "org.collective.linux-vm.socket-vmnet.plist",
   "org.nixos.nix-gc-weekly.plist",
@@ -3798,8 +3800,8 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4468,
-  "publishable": 3596,
-  "buildTops": 1903
+  "notOnPublicCache": 4469,
+  "publishable": 3597,
+  "buildTops": 1904
  }
 }
