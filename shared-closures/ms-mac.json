@@ -2,11 +2,11 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-30T23:02:55Z",
+ "generatedAt": "2026-12-31T13:23:04Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-e157094e1bb25c5a.tar",
-  "sha256": "e157094e1bb25c5a46c7f2410217bc119cd075dc301d08a45f0d9bd437f9c329",
+  "asset": "shared-closure-ms-mac-df1e96a1c320e334.tar",
+  "sha256": "df1e96a1c320e334b80e9a32297c3629eb3dbedca0e0ab103d4704e528d956a3",
   "bytes": 104171520
  },
  "tops": [
@@ -214,6 +214,7 @@
   "/nix/store/3cb6kwvmm1zbdflrfkqlqpm1wx7mlx4h-cltv-nix-eval-help.drv",
   "/nix/store/3cg8mkx3xsmy8m64djkg9h2vaycvcq10-cargo-package-vcpkg-0.2.15.drv",
   "/nix/store/3ddghngizncl2npgd1gj8xxlr612sjvy-cargo-package-proc-macro-crate-3.5.0.drv",
+  "/nix/store/3djbniw44wxbjbscqy2pg3i7a30yrlag-codex-unwrapped.drv",
   "/nix/store/3g69bjf68pc9ywb885bamfwln7018fsi-tiny_http-0.12.0.drv",
   "/nix/store/3hrqzryjssa3lpk2n444nxj6j9j46dz5-cargo-package-windows_x86_64_gnu-0.42.2.drv",
   "/nix/store/3hwlxszydrhq2kp9j8hiydpygshzbv8b-cargo-package-clipboard-win-5.4.3.drv",
@@ -300,7 +301,6 @@
   "/nix/store/4y1jmscxvr1n2j8k9s8m988g8sy9r1r8-cargo-package-deltae-0.3.2.drv",
   "/nix/store/4zvj6qrqf5c53ljbs55qdbbn3iw97h23-syn-3.0.10.drv",
   "/nix/store/50v1s0g62gsnflydxbzz71z0k6l0bcn9-cargo-package-rust-embed-impl-8.11.0.drv",
-  "/nix/store/528h9dfgly5g9f8335axs9jlqw09q2nd-codex-unwrapped.drv",
   "/nix/store/52jnqqp9k0shidnchcwx9sjvkc2ykib1-cargo-package-num_enum_derive-0.7.6.drv",
   "/nix/store/54jsvgllwiq0pahsa8d6qak21asxgia7-cargo-package-futures-task-0.3.32.drv",
   "/nix/store/54s07sldphn88dmfj97pimr9iz4nwqd5-cargo-package-sha1-0.10.6.drv",
@@ -732,6 +732,7 @@
   "/nix/store/c7flw1vfjrnxnr5mg3h8srzfp3l4hv7y-tinystr-0.8.5.drv",
   "/nix/store/ca2vd02xr9ki47zk1r9mvmxfsgxw6i6d-python3.14-mcp-types-2.2.0.drv",
   "/nix/store/ca3zyimkyx3y9wj86yd6mbznldsq2x9k-cargo-package-displaydoc-0.2.5.drv",
+  "/nix/store/cam4mbjj5hj45a8irqskf8z6bxmhh5m7-cargo-vendor-dir.drv",
   "/nix/store/cav6g0254h6sryizp603x1c85zq1vn09-cargo-package-rustls-0.23.46.drv",
   "/nix/store/cb3i300247r9j7lldbc7qrfs80af478c-cargo-package-wgpu-30.0.1.drv",
   "/nix/store/cb3lsxm3inkp2k2jzfvlpz2hbx2cjp1s-cargo-package-hashlink-0.10.0.drv",
@@ -1321,7 +1322,6 @@
   "/nix/store/mn4mp6glnr3rzill9y5f1w0fgv0kz0km-cargo-package-core-foundation-0.9.4.drv",
   "/nix/store/mnb8lz8yq0ffnwzarwdyznwc7v5wxp97-cargo-package-chrono-0.4.45.drv",
   "/nix/store/mnjab7b7sgf997f9k2anagry561r55d9-cargo-package-profiling-1.0.18.drv",
-  "/nix/store/mp376zyi7y2rccfjnga352lczyv369mh-source.drv",
   "/nix/store/mpai9ixpqp4aiaz0aixn8ma7qr69l8kl-cltv-nix-cache-help.drv",
   "/nix/store/mq7p39gbj8mizp4y2hsl86m7fp2yybvg-cargo-package-zerovec-0.11.8.drv",
   "/nix/store/mqnn18k2sd5dj2hp4i88a7ay6nrc8ixh-cargo-package-zvariant_derive-5.15.1.drv",
@@ -1492,7 +1492,7 @@
   "/nix/store/q997w2xcwfv1smimf5bxc2gkwm10f8yz-cargo-package-hermit-abi-0.5.2.drv",
   "/nix/store/qa00fmf4138rnwbmrzs0jw6fyarmca7l-python3.14-fabric-3.2.3.drv",
   "/nix/store/qchw1yjlgrswxdpbhd01l1cazlk8lxp8-cargo-package-windows-result-0.4.1.drv",
-  "/nix/store/qf2y84h2b9f548gk7kls0bygpvyqc2jw-claude-tmux-warn.drv",
+  "/nix/store/qdz8v94hbgl4xwf6nff47fzdq4n97dvb-claude-tmux-warn.drv",
   "/nix/store/qfm49n2djwm7j2b7cmwzl1xjgcf3nqca-darwin-version.json.drv",
   "/nix/store/qfpa0xfwhw2lwximalbk1vngb4g654xr-cargo-package-gix-protocol-0.56.0.drv",
   "/nix/store/qi7azlb9a3sgpyy8k0skyhn1xmi87l1x-cargo-package-rand-0.10.2.drv",
@@ -1876,7 +1876,6 @@
   "/nix/store/zhwvi1id4x9nlq37gvk044dyr10rcgr1-cargo-package-schemars-1.2.1.drv",
   "/nix/store/zhxi919sn7fyw600jwcl8ddji6wwj9bz-codex-checkout.drv",
   "/nix/store/zij3lmv1z19sbkaw3ljaf146cp1yd5jd-cargo-package-windows_aarch64_msvc-0.42.2.drv",
-  "/nix/store/zikr7lq34vfz7jyrdb1vxw1y7l5kn6vf-cargo-vendor-dir.drv",
   "/nix/store/zj5rd5ym9mm6qf8n8fh3r3v9af5rawmd-cargo-package-wayland-scanner-0.31.11.drv",
   "/nix/store/zjdsgqv9ys7i1qng8wcwmjcis1mcb0qm-cargo-package-windows-link-0.1.3.drv",
   "/nix/store/zk1vz3yxqvywwghc0qppwmn6z5azkc9p-cargo-package-if-addrs-0.13.4.drv",
@@ -3800,8 +3799,8 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4469,
-  "publishable": 3597,
-  "buildTops": 1904
+  "notOnPublicCache": 4466,
+  "publishable": 3596,
+  "buildTops": 1903
  }
 }
