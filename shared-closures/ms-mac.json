@@ -2,12 +2,12 @@
  "schema": 1,
  "machine": "ms-mac",
  "system": "aarch64-darwin",
- "generatedAt": "2026-12-31T13:23:04Z",
+ "generatedAt": "2026-12-31T22:51:27Z",
  "nixpkgs": "locked",
  "bundle": {
-  "asset": "shared-closure-ms-mac-df1e96a1c320e334.tar",
-  "sha256": "df1e96a1c320e334b80e9a32297c3629eb3dbedca0e0ab103d4704e528d956a3",
-  "bytes": 104171520
+  "asset": "shared-closure-ms-mac-5fa2fd58f316da32.tar",
+  "sha256": "5fa2fd58f316da3276be6902d049034d49c41597878d35906b3e882e0ec2b0bc",
+  "bytes": 104181760
  },
  "tops": [
   "/nix/store/01ajnahqcj1b625b6qkakc8khj32k3bl-cargo-package-tauri-2.11.5.drv",
@@ -16,6 +16,7 @@
   "/nix/store/04si3x1fj7ls1h7wynbdrnhx80zqbad9-cargo-package-regex-1.12.3.drv",
   "/nix/store/056783yaa0v4i0qhqh0v6p54cy44rk2a-cargo-package-gix-quote-0.6.2.drv",
   "/nix/store/058dchpkzmgszfhj9bmdc0q411bm4gyr-cargo-package-ratatui-0.30.2.drv",
+  "/nix/store/079msdkf6cdd749sc7rn89yrd5pgivz1-pdfjs-dist-6.5.438.drv",
   "/nix/store/07n3vcnhgvla8nv52zpkd57cv5gp72nj-cargo-package-petgraph-0.8.3.drv",
   "/nix/store/07x71siblqnv82ay4xz7swfb053wyzr9-cargo-package-portable-atomic-util-0.2.8.drv",
   "/nix/store/09is7s0zbbkr4ld5jdwhvsrp945kw6yz-cargo-package-windows-strings-0.5.1.drv",
@@ -3595,6 +3596,7 @@
   "p256-0.13.2",
   "path-binaries",
   "pdf-extract-0.12.0",
+  "pdfjs-dist-6.5.438",
   "pebble-client-0.1.0",
   "pi-checkout",
   "pi-src-with-lock",
@@ -3799,8 +3801,8 @@
   "zune-jpeg-0.4.21"
  ],
  "counts": {
-  "notOnPublicCache": 4466,
-  "publishable": 3596,
-  "buildTops": 1903
+  "notOnPublicCache": 4471,
+  "publishable": 3598,
+  "buildTops": 1904
  }
 }
